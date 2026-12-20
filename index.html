@@ -6,11 +6,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#08080d">
 <title>KY.frame | تدوین ویدئو</title>
-<meta name="description" content="KY.frame | تدوین تخصصی ریلز اینستاگرامی، ویدئوهای تبلیغاتی، گیمینگ و محتوای ویدئویی">
+<meta name="description" content="تدوین تخصصی ویدئو و ریلز اینستاگرامی توسط KY.frame">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
-
 :root {
   --bg:#08080d;
   --card:#11111c;
@@ -20,439 +22,174 @@
   --text:#f5f3ff;
   --muted:#aaa5bd;
 }
-
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html { scroll-behavior:smooth; }
-
-body {
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
   background:var(--bg);
   color:var(--text);
   font-family:'Vazirmatn',sans-serif;
   line-height:1.9;
   overflow-x:hidden;
 }
-
-a {
-  color:inherit;
-  text-decoration:none;
-}
-
-.container {
-  width:min(1100px,90%);
-  margin:auto;
-}
-
-/* HEADER */
-
-header {
-  position:sticky;
-  top:0;
-  z-index:100;
-  background:rgba(8,8,13,.90);
+a{color:inherit;text-decoration:none}
+.container{width:min(1100px,90%);margin:auto}
+header{
+  position:sticky;top:0;z-index:100;
+  background:#08080deF;
   backdrop-filter:blur(15px);
   border-bottom:1px solid #292238;
 }
-
-.nav {
-  min-height:78px;
-  display:flex;
+.nav{
+  min-height:78px;display:flex;
   justify-content:space-between;
-  align-items:center;
-  gap:20px;
+  align-items:center;gap:20px;
 }
-
-.logo-area {
-  display:flex;
-  align-items:center;
-  gap:10px;
-}
-
-.logo-img {
-  width:53px;
-  height:53px;
-  object-fit:contain;
-}
-
-.logo-text {
-  font-size:23px;
-  font-weight:900;
+.logo-area{display:flex;align-items:center;gap:10px}
+.logo-img{width:53px;height:53px;object-fit:contain}
+.logo-text{
+  font-size:23px;font-weight:900;
   background:linear-gradient(90deg,var(--blue),var(--purple),var(--pink));
-  -webkit-background-clip:text;
-  color:transparent;
+  -webkit-background-clip:text;color:transparent;
 }
-
-.nav-links {
-  display:flex;
-  gap:20px;
-  align-items:center;
-  font-size:13px;
-}
-
-.nav-links a {
-  color:var(--muted);
-  transition:.3s;
-}
-
-.nav-links a:hover {
-  color:var(--blue);
-}
-
-.menu-btn {
-  display:none;
-  border:1px solid #49336a;
-  background:var(--card);
-  color:white;
-  padding:7px 13px;
-  border-radius:10px;
+.nav-links{display:flex;gap:20px;align-items:center;font-size:13px}
+.nav-links a{color:var(--muted);transition:.3s}
+.nav-links a:hover{color:var(--blue)}
+.menu-btn{
+  display:none;border:1px solid #49336a;
+  background:var(--card);color:white;
+  padding:7px 13px;border-radius:10px;
   font-family:inherit;
 }
-
-/* HERO */
-
-.hero {
-  min-height:620px;
-  display:flex;
-  align-items:center;
-  text-align:center;
-  position:relative;
-  overflow:hidden;
+.hero{
+  min-height:620px;display:flex;align-items:center;
+  text-align:center;overflow:hidden;
   background:
-    radial-gradient(ellipse at 50% 35%,#40206a55,transparent 55%),
-    radial-gradient(ellipse at 15% 80%,#075d8950,transparent 45%);
+  radial-gradient(ellipse at 50% 35%,#40206a55,transparent 55%),
+  radial-gradient(ellipse at 15% 80%,#075d8950,transparent 45%);
 }
-
-.hero-content {
-  max-width:800px;
-  margin:auto;
-  padding:80px 0;
-}
-
-.hero-logo {
-  width:min(310px,75%);
-  height:auto;
-  object-fit:contain;
-  margin-bottom:20px;
+.hero-content{max-width:800px;margin:auto;padding:80px 0}
+.hero-logo{
+  width:min(310px,75%);height:auto;
+  object-fit:contain;margin:20px 0;
   filter:drop-shadow(0 0 20px #8e38ff55);
 }
-
-.hero-tag {
-  display:inline-block;
-  border:1px solid #7144a9;
-  color:#d6b8ff;
-  border-radius:30px;
-  padding:5px 17px;
-  font-size:13px;
-  margin-bottom:18px;
+.hero-tag{
+  display:inline-block;border:1px solid #7144a9;
+  color:#d6b8ff;border-radius:30px;
+  padding:5px 17px;font-size:13px;
 }
-
-.hero h1 {
-  font-size:clamp(35px,7vw,65px);
-  font-weight:900;
+.hero h1{
+  font-size:clamp(35px,7vw,65px);font-weight:900;
   background:linear-gradient(90deg,var(--blue),var(--purple),var(--pink));
-  -webkit-background-clip:text;
-  color:transparent;
+  -webkit-background-clip:text;color:transparent;
 }
-
-.hero h2 {
-  font-size:clamp(19px,3vw,27px);
-  margin:12px 0;
-}
-
-.hero p {
-  color:var(--muted);
-  max-width:600px;
-  margin:15px auto 25px;
-}
-
-.btn {
-  display:inline-block;
-  padding:11px 25px;
-  margin:5px;
+.hero h2{font-size:clamp(19px,3vw,27px);margin:12px 0}
+.hero p{color:var(--muted);max-width:600px;margin:15px auto 25px}
+.btn{
+  display:inline-block;padding:11px 25px;margin:5px;
   border-radius:12px;
   background:linear-gradient(110deg,var(--purple),var(--pink));
-  color:white;
-  font-weight:700;
-  box-shadow:0 0 25px #9b5cff40;
-  transition:.3s;
+  color:white;font-weight:700;
+  box-shadow:0 0 25px #9b5cff40;transition:.3s;
 }
-
-.btn:hover {
-  transform:translateY(-4px);
-  box-shadow:0 0 30px #9b5cff90;
+.btn:hover{transform:translateY(-4px);box-shadow:0 0 30px #9b5cff90}
+.btn-outline{background:transparent;border:1px solid var(--blue);color:var(--blue);box-shadow:none}
+section{padding:85px 0;scroll-margin-top:85px}
+.section-title{text-align:center;font-size:30px;margin-bottom:12px}
+.section-title span{color:var(--purple)}
+.section-desc{
+  text-align:center;color:var(--muted);
+  max-width:680px;margin:0 auto 40px;font-size:14px;
 }
-
-.btn-outline {
-  background:transparent;
-  border:1px solid var(--blue);
-  color:var(--blue);
-  box-shadow:none;
-}
-
-/* SECTIONS */
-
-section {
-  padding:85px 0;
-  scroll-margin-top:85px;
-}
-
-.section-title {
-  text-align:center;
-  font-size:30px;
-  margin-bottom:12px;
-}
-
-.section-title span {
-  color:var(--purple);
-}
-
-.section-desc {
-  text-align:center;
-  color:var(--muted);
-  max-width:680px;
-  margin:0 auto 40px;
-  font-size:14px;
-}
-
-/* PORTFOLIO */
-
-.portfolio-grid {
+.portfolio-grid{
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
   gap:22px;
 }
-
-.portfolio-card {
-  background:var(--card);
-  border:1px solid #292238;
-  border-radius:18px;
-  overflow:hidden;
-  transition:.3s;
+.portfolio-card{
+  background:var(--card);border:1px solid #292238;
+  border-radius:18px;overflow:hidden;transition:.3s;
 }
-
-.portfolio-card:hover {
-  transform:translateY(-6px);
-  border-color:var(--purple);
+.portfolio-card:hover{
+  transform:translateY(-6px);border-color:var(--purple);
   box-shadow:0 10px 35px #9b5cff20;
 }
-
-.portfolio-card video {
-  width:100%;
-  aspect-ratio:9/16;
-  max-height:420px;
-  display:block;
-  object-fit:contain;
-  background:#000;
+.portfolio-card video{
+  width:100%;aspect-ratio:9/16;max-height:420px;
+  display:block;object-fit:contain;background:#000;
 }
-
-.portfolio-card h3 {
-  padding:14px;
-  font-size:15px;
-}
-
-.instagram-more {
-  text-align:center;
-  margin-top:35px;
-}
-
-/* SERVICES */
-
-.services-grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+.portfolio-card h3{padding:14px;font-size:15px}
+.instagram-more{text-align:center;margin-top:35px}
+.services-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
   gap:22px;
 }
-
-.service-card {
-  padding:25px;
-  background:var(--card);
-  border:1px solid #292238;
-  border-radius:18px;
-  transition:.3s;
+.service-card{
+  padding:25px;background:var(--card);
+  border:1px solid #292238;border-radius:18px;transition:.3s;
 }
-
-.service-card:hover {
-  transform:translateY(-6px);
-  border-color:var(--purple);
-  box-shadow:0 10px 35px #9b5cff20;
-}
-
-.service-card .symbol {
-  font-size:30px;
-  margin-bottom:10px;
-}
-
-.service-card h3 {
-  font-size:17px;
-  margin-bottom:8px;
-}
-
-.service-card p {
-  color:var(--muted);
-  font-size:14px;
-}
-
-.notice {
-  margin-top:25px;
-  padding:18px;
+.service-card:hover{transform:translateY(-6px);border-color:var(--purple)}
+.symbol{font-size:30px;margin-bottom:10px}
+.service-card h3{font-size:17px;margin-bottom:8px}
+.service-card p{color:var(--muted);font-size:14px}
+.notice{
+  margin-top:25px;padding:18px;
   border-right:3px solid var(--pink);
-  background:#211226;
-  border-radius:10px;
-  color:#f4c9e9;
-  font-size:14px;
+  background:#211226;border-radius:10px;
+  color:#f4c9e9;font-size:14px;
 }
-
-/* ABOUT */
-
-.about-box {
-  max-width:800px;
-  margin:auto;
-  background:var(--card);
-  border:1px solid #34264a;
-  padding:35px;
-  border-radius:20px;
-  text-align:center;
+.about-box{
+  max-width:800px;margin:auto;background:var(--card);
+  border:1px solid #34264a;padding:35px;
+  border-radius:20px;text-align:center;
 }
-
-.about-box p {
-  color:var(--muted);
-  margin-top:15px;
+.about-box p{color:var(--muted);margin-top:15px}
+.about-box strong{color:var(--blue)}
+.pricing-box{
+  max-width:750px;margin:auto;background:var(--card);
+  border:1px solid #49336a;padding:30px;border-radius:20px;
 }
-
-.about-box strong {
-  color:var(--blue);
-}
-
-/* PRICING */
-
-.pricing-box {
-  max-width:750px;
-  margin:auto;
-  background:var(--card);
-  border:1px solid #49336a;
-  padding:30px;
-  border-radius:20px;
-}
-
-.pricing-box ul {
-  padding-right:22px;
-  color:var(--muted);
-  margin:15px 0;
-}
-
-.pricing-box li {
-  margin:7px 0;
-}
-
-/* CONTACT */
-
-.contact-grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+.pricing-box ul{padding-right:22px;color:var(--muted);margin:15px 0}
+.pricing-box li{margin:7px 0}
+.contact-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
   gap:18px;
 }
-
-.contact-card {
-  text-align:center;
-  background:var(--card);
-  border:1px solid #302541;
-  border-radius:15px;
-  padding:22px 12px;
-  transition:.3s;
+.contact-card{
+  text-align:center;background:var(--card);
+  border:1px solid #302541;border-radius:15px;
+  padding:22px 12px;transition:.3s;
 }
-
-.contact-card:hover {
-  border-color:var(--blue);
-  transform:translateY(-4px);
+.contact-card:hover{border-color:var(--blue);transform:translateY(-4px)}
+.contact-card span{display:block;font-size:25px;margin-bottom:8px}
+.contact-card small{color:var(--muted);display:block}
+.phone-box{
+  text-align:center;margin-top:30px;padding:25px;
+  border:1px solid #7144a9;background:#171023;border-radius:16px;
 }
-
-.contact-card span {
-  display:block;
-  font-size:25px;
-  margin-bottom:8px;
+.phone-box h3{color:var(--pink);margin-bottom:7px}
+.phone-box p{color:var(--muted);font-size:13px}
+.phone-number{
+  display:inline-block;direction:ltr;font-size:25px;
+  color:var(--blue);font-weight:800;margin:10px;
 }
-
-.contact-card small {
-  color:var(--muted);
-  display:block;
+footer{
+  padding:35px 0;text-align:center;background:#050509;
+  border-top:1px solid #292238;color:var(--muted);font-size:13px;
 }
-
-.phone-box {
-  text-align:center;
-  margin-top:30px;
-  padding:25px;
-  border:1px solid #7144a9;
-  background:#171023;
-  border-radius:16px;
-}
-
-.phone-box h3 {
-  color:var(--pink);
-  margin-bottom:7px;
-}
-
-.phone-box p {
-  color:var(--muted);
-  font-size:13px;
-}
-
-.phone-number {
-  display:inline-block;
-  direction:ltr;
-  font-size:25px;
-  color:var(--blue);
-  font-weight:800;
-  margin:10px;
-}
-
-/* FOOTER */
-
-footer {
-  padding:35px 0;
-  text-align:center;
-  background:#050509;
-  border-top:1px solid #292238;
-  color:var(--muted);
-  font-size:13px;
-}
-
-.footer-logo {
-  width:75px;
-  height:75px;
-  object-fit:contain;
-  margin-bottom:10px;
-}
-
-/* MOBILE */
-
-@media(max-width:750px) {
-  .menu-btn { display:block; }
-
-  .nav-links {
-    display:none;
-    position:absolute;
-    top:78px;
-    right:0;
-    left:0;
-    padding:20px;
-    background:#10101a;
+.footer-logo{width:75px;height:75px;object-fit:contain;margin-bottom:10px}
+@media(max-width:750px){
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;position:absolute;top:78px;right:0;left:0;
+    padding:20px;background:#10101a;
     border-bottom:1px solid #49336a;
-    flex-direction:column;
-    align-items:stretch;
-    text-align:center;
+    flex-direction:column;align-items:stretch;text-align:center;
   }
-
-  .nav-links.active { display:flex; }
-
-  .hero { min-height:520px; }
-
-  section { padding:65px 0; }
-
-  .about-box,.pricing-box { padding:23px; }
+  .nav-links.active{display:flex}
+  .hero{min-height:520px}
+  section{padding:65px 0}
+  .about-box,.pricing-box{padding:23px}
 }
 </style>
 </head>
@@ -461,14 +198,11 @@ footer {
 
 <header>
   <div class="container nav">
-
     <a href="#home" class="logo-area">
-      <img src="logo.png" alt="لوگوی KY.frame" class="logo-img">
+      <img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="لوگوی KY.frame" class="logo-img">
       <span class="logo-text">KY.frame</span>
     </a>
-
     <button class="menu-btn" onclick="toggleMenu()">☰ منو</button>
-
     <nav class="nav-links" id="navLinks">
       <a href="#home">خانه</a>
       <a href="#portfolio">نمونه‌کارها</a>
@@ -477,59 +211,40 @@ footer {
       <a href="#pricing">تعرفه‌ها</a>
       <a href="#contact">ارتباط با من</a>
     </nav>
-
   </div>
 </header>
 
 <main>
 
-<!-- HOME -->
-
 <section class="hero" id="home">
   <div class="container hero-content">
-
     <span class="hero-tag">VIDEO EDITING & CREATIVE DESIGN</span>
-
     <br>
-
-    <img src="logo.png" alt="KY.frame" class="hero-logo">
-
+    <img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame" class="hero-logo">
     <h1>KY.frame</h1>
-
     <h2>تدوین ویدئو، با نگاهی متفاوت</h2>
-
     <p>
       اینجا دنیای تصویر، خلاقیت و تدوینه.
       من در KY.frame تلاش می‌کنم هر ویدئو رو
       به تجربه‌ای جذاب و متفاوت تبدیل کنم.
     </p>
-
     <strong>برای دیدن نمونه‌کارها و ثبت سفارش، همراه من باشید.</strong>
-
     <div style="margin-top:25px">
       <a href="#portfolio" class="btn">مشاهده نمونه‌کارها</a>
       <a href="https://t.me/KY_frame" class="btn btn-outline">ثبت سفارش</a>
     </div>
-
   </div>
 </section>
 
-<!-- PORTFOLIO -->
-
 <section id="portfolio">
   <div class="container">
-
-    <h2 class="section-title">
-      نمونه‌کار <span>ادیت ریلز اینستاگرامی</span>
-    </h2>
-
+    <h2 class="section-title">نمونه‌کار <span>ادیت ریلز اینستاگرامی</span></h2>
     <p class="section-desc">
       در این بخش می‌تونید بخشی از نمونه‌کارهای تدوین ریلز اینستاگرامی من رو مشاهده کنید.
       از تدوین ویدئوهای تبلیغاتی و معرفی محصولات تا ریلزهای خلاقانه و سرگرمی.
     </p>
 
     <div class="portfolio-grid">
-
       <div class="portfolio-card">
         <video controls playsinline preload="metadata">
           <source src="videos/VID_20261218_015445_294.mp4" type="video/mp4">
@@ -564,140 +279,98 @@ footer {
         </video>
         <h3>نمونه تدوین پنجم</h3>
       </div>
-
     </div>
 
     <div class="instagram-more">
-
       <p class="section-desc">
         نمونه‌کارهای بیشتر و جدیدتر من رو در پیج اینستاگرام KY.frame دنبال کنید.
       </p>
-
-      <a href="https://instagram.com/KY.frame"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="btn">
+      <a href="https://instagram.com/KY.frame" target="_blank" rel="noopener noreferrer" class="btn">
         مشاهده نمونه‌کارهای بیشتر در اینستاگرام
       </a>
-
     </div>
   </div>
 </section>
 
-<!-- SERVICES -->
-
 <section id="services">
   <div class="container">
-
     <h2 class="section-title">خدمات <span>تدوین ویدئو</span></h2>
-
-    <p class="section-desc">
-      فعالیت من به‌صورت تخصصی در زمینه تدوین ویدئو هست.
-    </p>
+    <p class="section-desc">فعالیت من به‌صورت تخصصی در زمینه تدوین ویدئو هست.</p>
 
     <div class="services-grid">
-
       <div class="service-card">
         <div class="symbol">🎬</div>
         <h3>تدوین ریلز اینستاگرامی</h3>
         <p>ساخت و تدوین ویدئوهای جذاب برای شبکه‌های اجتماعی.</p>
       </div>
-
       <div class="service-card">
         <div class="symbol">📢</div>
         <h3>ویدئوهای تبلیغاتی</h3>
         <p>تدوین ویدئوهای تبلیغاتی و معرفی محصولات.</p>
       </div>
-
       <div class="service-card">
         <div class="symbol">🎮</div>
         <h3>تدوین گیمینگ</h3>
         <p>ساخت ویدئوهای گیمینگ با ریتم و جلوه‌های جذاب.</p>
       </div>
-
       <div class="service-card">
         <div class="symbol">🏭</div>
         <h3>ویدئوهای صنعتی و تجاری</h3>
         <p>تدوین محتوای ویدئویی برای معرفی کسب‌وکارها.</p>
       </div>
-
       <div class="service-card">
         <div class="symbol">✨</div>
         <h3>تدوین سینمایی و خلاقانه</h3>
         <p>ساخت ویدئوهای متفاوت با فضاسازی و جلوه‌های بصری.</p>
       </div>
-
       <div class="service-card">
         <div class="symbol">🎨</div>
         <h3>استوری موشن</h3>
         <p>ساخت محتوای ویدئویی و موشن برای استوری.</p>
       </div>
-
       <div class="service-card">
         <div class="symbol">🎧</div>
         <h3>اصلاح و بهبود ویدئو</h3>
         <p>اصلاح رنگ، صداگذاری، افکت و ترنزیشن.</p>
       </div>
-
     </div>
 
     <div class="notice">
       توجه: فعالیت من صرفاً در زمینه تدوین ویدئو است و خدمات ادیت و روتوش عکس انجام نمی‌دم.
     </div>
-
   </div>
 </section>
 
-<!-- ABOUT -->
-
 <section id="about">
   <div class="container">
-
     <h2 class="section-title">درباره <span>من</span></h2>
-
     <div class="about-box">
-
       <h3>یوسف عدالتی</h3>
-
       <p>من یوسف عدالتی هستم، ۲۱ ساله و ساکن مشهد.</p>
-
       <p>
         حدود دو ساله که در حوزه تدوین ویدئو فعالیت می‌کنم
         و در این مدت تلاش کردم مهارت و سبک کاری خودم رو توسعه بدم.
       </p>
-
       <p>
         پیش از این با نام <strong>edalattopia</strong> فعالیت داشتم؛
         اما به دلایلی فعالیت اون صفحه متوقف شد و حالا مسیر جدیدم رو
         با برند <strong>KY.frame</strong> ادامه می‌دم.
       </p>
-
-      <p>
-        هدف من خلق ویدئوهایی جذاب، تأثیرگذار و متناسب با هویت هر پروژه است.
-      </p>
-
+      <p>هدف من خلق ویدئوهایی جذاب، تأثیرگذار و متناسب با هویت هر پروژه است.</p>
     </div>
   </div>
 </section>
 
-<!-- PRICING -->
-
 <section id="pricing">
   <div class="container">
-
     <h2 class="section-title">تعرفه <span>خدمات</span></h2>
-
     <div class="pricing-box">
-
       <h3>هزینه تدوین چطور محاسبه می‌شه؟</h3>
-
       <p style="color:var(--muted);margin-top:12px">
         هزینه تدوین به نوع پروژه و جزئیات سفارش بستگی داره
         و برای همه پروژه‌ها قیمت ثابتی در نظر گرفته نشده.
       </p>
-
       <p style="margin-top:20px">مواردی که در تعیین هزینه مؤثر هستند:</p>
-
       <ul>
         <li>مدت زمان ویدئوی خام و خروجی نهایی</li>
         <li>سبک و سطح پیچیدگی تدوین</li>
@@ -706,130 +379,78 @@ footer {
         <li>تعداد ویدئوهای مورد سفارش</li>
         <li>زمان تحویل پروژه</li>
       </ul>
-
       <p style="color:var(--muted)">
         برای دریافت قیمت دقیق، جزئیات پروژه‌تون رو از طریق راه‌های ارتباطی ارسال کنید
         تا پس از بررسی، هزینه و زمان تحویل اعلام بشه.
       </p>
-
       <div style="text-align:center;margin-top:20px">
         <a href="https://t.me/KY_frame" class="btn">استعلام هزینه پروژه</a>
       </div>
-
     </div>
   </div>
 </section>
 
-<!-- CONTACT -->
-
 <section id="contact">
   <div class="container">
-
     <h2 class="section-title">راه‌های <span>ارتباطی</span></h2>
-
     <p class="section-desc">
       برای مشاهده جدیدترین نمونه‌کارها، ارتباط با من و ثبت سفارش
       می‌تونید از راه‌های زیر اقدام کنید.
     </p>
 
     <div class="contact-grid">
-
-      <a class="contact-card"
-         href="https://instagram.com/KY.frame"
-         target="_blank"
-         rel="noopener noreferrer">
-        <span>📸</span>
-        <strong>اینستاگرام</strong>
-        <small>@KY.frame</small>
+      <a class="contact-card" href="https://instagram.com/KY.frame" target="_blank" rel="noopener noreferrer">
+        <span>📸</span><strong>اینستاگرام</strong><small>@KY.frame</small>
       </a>
-
-      <a class="contact-card"
-         href="https://t.me/KY_frame"
-         target="_blank"
-         rel="noopener noreferrer">
-        <span>💬</span>
-        <strong>ارتباط مستقیم تلگرام</strong>
-        <small>@KY_frame</small>
+      <a class="contact-card" href="https://t.me/KY_frame" target="_blank" rel="noopener noreferrer">
+        <span>💬</span><strong>ارتباط مستقیم تلگرام</strong><small>@KY_frame</small>
       </a>
-
-      <a class="contact-card"
-         href="https://t.me/KYEframe"
-         target="_blank"
-         rel="noopener noreferrer">
-        <span>📢</span>
-        <strong>کانال تلگرام</strong>
-        <small>@KYEframe</small>
+      <a class="contact-card" href="https://t.me/KYEframe" target="_blank" rel="noopener noreferrer">
+        <span>📢</span><strong>کانال تلگرام</strong><small>@KYEframe</small>
       </a>
-
-      <a class="contact-card"
-         href="https://t.me/Kyframe_bot"
-         target="_blank"
-         rel="noopener noreferrer">
-        <span>🤖</span>
-        <strong>ربات تلگرام</strong>
-        <small>@Kyframe_bot</small>
+      <a class="contact-card" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener noreferrer">
+        <span>🤖</span><strong>ربات تلگرام</strong><small>@Kyframe_bot</small>
       </a>
-
     </div>
 
     <div class="phone-box">
-
       <h3>تماس ضروری</h3>
-
-      <p>
-        اگر کارتون ضروریه، می‌تونید تماس بگیرید یا پیامک ارسال کنید.
-      </p>
-
-      <a href="tel:09926335920" class="phone-number">
-        09926335920
-      </a>
-
+      <p>اگر کارتون ضروریه، می‌تونید تماس بگیرید یا پیامک ارسال کنید.</p>
+      <a href="tel:09926335920" class="phone-number">09926335920</a>
       <div>
         <a href="sms:09926335920" class="btn btn-outline">ارسال پیامک</a>
         <a href="tel:09926335920" class="btn">تماس تلفنی</a>
       </div>
-
     </div>
-
   </div>
 </section>
 
 </main>
 
-<!-- FOOTER -->
-
 <footer>
   <div class="container">
-
-    <img src="logo.png" alt="لوگوی KY.frame" class="footer-logo">
-
+    <img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="لوگوی KY.frame" class="footer-logo">
     <h3 style="color:var(--purple)">KY.frame</h3>
-
     <p>هر فریم، یک فرصت برای متفاوت دیده شدن.</p>
-
-    <p style="margin-top:12px">
-      © 2026 KY.frame | All Rights Reserved
-    </p>
-
+    <p style="margin-top:12px">© 2026 KY.frame | All Rights Reserved</p>
   </div>
 </footer>
 
 <script>
-function toggleMenu() {
+function toggleMenu(){
   document.getElementById('navLinks').classList.toggle('active');
 }
 
-document.querySelectorAll('.nav-links a').forEach(link => {
-  link.addEventListener('click', () => {
+document.querySelectorAll('.nav-links a').forEach(link=>{
+  link.addEventListener('click',()=>{
     document.getElementById('navLinks').classList.remove('active');
   });
 });
 
-// جلوگیری از پخش همزمان چند ویدئو
-document.querySelectorAll('video').forEach(video => {
-  video.addEventListener('play', () => {
-    document.querySelectorAll('video').forEach(other => {
-      if (other !== video) other.pause();
+document.querySelectorAll('video').forEach(video=>{
+  video.addEventListener('play',()=>{
+    document.querySelectorAll('video').forEach(other=>{
+      if(other!==video) other.pause();
     });
   });
 });
