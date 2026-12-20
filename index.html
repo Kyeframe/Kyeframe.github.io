@@ -1,0 +1,642 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08080d">
+<title>KY.frame | تدوین و طراحی ویدئو</title>
+<meta name="description" content="نمونه کارهای تدوین ویدئو KY.frame؛ ادیت ریلز، گیمینگ، تبلیغاتی و صنعتی">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#08080d;
+  --panel:#11111b;
+  --purple:#a855f7;
+  --pink:#ec4899;
+  --blue:#38bdf8;
+  --white:#f5f3ff;
+  --muted:#9995aa;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  scroll-behavior:smooth;
+}
+
+body {
+  background:var(--bg);
+  color:var(--white);
+  font-family:'Vazirmatn',sans-serif;
+  overflow-x:hidden;
+}
+
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  background:
+  radial-gradient(circle at 15% 15%,#7c3aed18,transparent 30%),
+  radial-gradient(circle at 85% 50%,#ec489915,transparent 30%);
+  pointer-events:none;
+  z-index:-1;
+}
+
+a {text-decoration:none;color:inherit}
+
+.container {
+  width:min(1150px,90%);
+  margin:auto;
+}
+
+nav {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:#08080ddd;
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid #ffffff12;
+}
+
+.nav-inner {
+  height:75px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+.logo {
+  font-size:27px;
+  font-weight:900;
+  letter-spacing:-1px;
+  direction:ltr;
+  background:linear-gradient(90deg,var(--blue),var(--purple),var(--pink));
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.nav-links {
+  display:flex;
+  gap:28px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.nav-links a:hover {color:white}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:13px 25px;
+  border-radius:12px;
+  background:linear-gradient(100deg,var(--purple),var(--pink));
+  color:white;
+  font-weight:700;
+  font-size:14px;
+  box-shadow:0 0 25px #a855f744;
+  transition:.3s;
+}
+
+.btn:hover {
+  transform:translateY(-4px);
+  box-shadow:0 0 35px #a855f777;
+}
+
+.hero {
+  min-height:650px;
+  display:flex;
+  align-items:center;
+  text-align:center;
+  justify-content:center;
+  position:relative;
+  padding:100px 0;
+}
+
+.hero-content {max-width:800px}
+
+.tag {
+  display:inline-block;
+  padding:8px 18px;
+  border:1px solid #a855f755;
+  color:#d8b4fe;
+  background:#a855f711;
+  border-radius:30px;
+  font-size:12px;
+  margin-bottom:30px;
+}
+
+.hero h1 {
+  font-size:clamp(43px,8vw,85px);
+  font-weight:900;
+  line-height:1.35;
+  margin-bottom:20px;
+}
+
+.gradient {
+  background:linear-gradient(90deg,var(--blue),var(--purple),var(--pink));
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.hero p {
+  color:var(--muted);
+  line-height:2.2;
+  max-width:590px;
+  margin:0 auto 30px;
+  font-size:15px;
+}
+
+.hero-actions {
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+}
+
+.btn-outline {
+  border:1px solid #ffffff30;
+  padding:13px 25px;
+  border-radius:12px;
+  font-size:14px;
+  transition:.3s;
+}
+
+.btn-outline:hover {
+  border-color:var(--purple);
+  color:#d8b4fe;
+}
+
+.scroll {
+  position:absolute;
+  bottom:30px;
+  color:#777;
+  font-size:12px;
+}
+
+.section {
+  padding:95px 0;
+}
+
+.section-head {
+  text-align:center;
+  margin-bottom:45px;
+}
+
+.section-head small {
+  color:var(--pink);
+  font-size:12px;
+}
+
+.section-head h2 {
+  font-size:35px;
+  margin:12px 0;
+}
+
+.section-head p {
+  color:var(--muted);
+  font-size:13px;
+}
+
+.filters {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:35px;
+}
+
+.filter {
+  background:#151520;
+  border:1px solid #ffffff12;
+  color:#aaa;
+  padding:9px 18px;
+  border-radius:30px;
+  font-family:inherit;
+  cursor:pointer;
+}
+
+.filter.active,.filter:hover {
+  color:white;
+  background:#a855f733;
+  border-color:var(--purple);
+}
+
+.portfolio-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.work {
+  background:var(--panel);
+  border:1px solid #ffffff12;
+  border-radius:18px;
+  overflow:hidden;
+  transition:.35s;
+}
+
+.work:hover {
+  transform:translateY(-8px);
+  border-color:#a855f788;
+  box-shadow:0 15px 40px #a855f71a;
+}
+
+.work.hidden {display:none}
+
+.work-media {
+  aspect-ratio:4/5;
+  background:linear-gradient(145deg,#29203e,#10101b);
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  overflow:hidden;
+}
+
+.work-media img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.play {
+  position:absolute;
+  width:55px;
+  height:55px;
+  display:grid;
+  place-items:center;
+  border-radius:50%;
+  background:#ffffff22;
+  backdrop-filter:blur(10px);
+  border:1px solid #ffffff55;
+  font-size:22px;
+}
+
+.work-info {padding:20px}
+
+.work-info h3 {font-size:16px;margin-bottom:8px}
+
+.work-info p {
+  font-size:12px;
+  color:var(--muted);
+}
+
+.services-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+
+.service {
+  padding:30px 25px;
+  border-radius:18px;
+  background:linear-gradient(145deg,#171421,#101019);
+  border:1px solid #ffffff12;
+  transition:.3s;
+}
+
+.service:hover {border-color:var(--pink)}
+
+.service-icon {
+  font-size:30px;
+  margin-bottom:20px;
+}
+
+.service h3 {font-size:17px;margin-bottom:12px}
+
+.service p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:2.1;
+}
+
+.about {
+  background:#11111b;
+  border:1px solid #ffffff12;
+  border-radius:25px;
+  padding:50px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+
+.about h2 {
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+.about p {
+  color:var(--muted);
+  line-height:2.5;
+  font-size:14px;
+}
+
+.about-box {
+  min-height:220px;
+  border-radius:20px;
+  display:grid;
+  place-items:center;
+  background:radial-gradient(circle,#9333ea44,transparent 65%);
+  font-size:65px;
+  font-weight:900;
+  direction:ltr;
+  color:#d8b4fe;
+}
+
+.contact {
+  text-align:center;
+  padding:65px 20px;
+  border-radius:25px;
+  background:linear-gradient(120deg,#6d28d922,#db277722);
+  border:1px solid #a855f744;
+}
+
+.contact h2 {font-size:32px;margin-bottom:15px}
+
+.contact p {
+  color:var(--muted);
+  margin-bottom:28px;
+  font-size:14px;
+}
+
+.socials {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:25px;
+}
+
+.socials a {
+  border:1px solid #ffffff22;
+  padding:10px 20px;
+  border-radius:10px;
+  font-size:13px;
+  transition:.3s;
+}
+
+.socials a:hover {
+  border-color:var(--pink);
+  color:#f9a8d4;
+}
+
+footer {
+  padding:30px 0;
+  text-align:center;
+  border-top:1px solid #ffffff12;
+  color:#777;
+  font-size:12px;
+  margin-top:70px;
+}
+
+footer strong {color:#d8b4fe}
+
+@media(max-width:850px) {
+  .portfolio-grid,.services-grid {grid-template-columns:repeat(2,1fr)}
+  .about {grid-template-columns:1fr}
+}
+
+@media(max-width:600px) {
+  .nav-links {display:none}
+  .nav-inner {height:65px}
+  .portfolio-grid,.services-grid {grid-template-columns:1fr 1fr;gap:12px}
+  .work-info {padding:12px}
+  .work-info h3 {font-size:13px}
+  .work-info p {font-size:10px}
+  .section {padding:70px 0}
+  .section-head h2 {font-size:27px}
+  .about {padding:25px}
+  .hero {min-height:570px}
+  .hero h1 {font-size:48px}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+ <div class="container nav-inner">
+  <a class="logo" href="#">KY.frame</a>
+  <div class="nav-links">
+   <a href="#home">خانه</a>
+   <a href="#portfolio">نمونه‌کارها</a>
+   <a href="#services">خدمات</a>
+   <a href="#about">درباره من</a>
+   <a href="#contact">ارتباط</a>
+  </div>
+  <a class="btn" href="#contact">سفارش تدوین</a>
+ </div>
+</nav>
+
+<header class="hero container" id="home">
+ <div class="hero-content">
+  <span class="tag">CREATIVE VIDEO EDITOR</span>
+  <h1>تصاویرت رو به<br><span class="gradient">تجربه تبدیل کن.</span></h1>
+  <p>
+   اینجا جاییه که خلاقیت، جزئیات و تکنولوژی کنار هم قرار می‌گیرن.
+   به دنیای تدوین حرفه‌ای KY.frame خوش اومدی.
+  </p>
+  <div class="hero-actions">
+   <a class="btn" href="#portfolio">مشاهده نمونه‌کارها</a>
+   <a class="btn-outline" href="#contact">شروع همکاری</a>
+  </div>
+ </div>
+ <span class="scroll">↓ برای کشف بیشتر اسکرول کن</span>
+</header>
+
+<section class="section" id="portfolio">
+ <div class="container">
+  <div class="section-head">
+   <small>MY CREATIONS</small>
+   <h2>نمونه‌کارهای <span class="gradient">من</span></h2>
+   <p>هر فریم، یک داستان متفاوت.</p>
+  </div>
+
+  <div class="filters">
+   <button class="filter active" data-filter="all">همه</button>
+   <button class="filter" data-filter="reels">ریلز و تبلیغاتی</button>
+   <button class="filter" data-filter="gaming">گیمینگ</button>
+   <button class="filter" data-filter="industrial">صنعتی</button>
+   <button class="filter" data-filter="motion">موشن گرافیک</button>
+  </div>
+
+  <div class="portfolio-grid">
+
+   <article class="work" data-category="reels">
+    <div class="work-media">
+     <div class="play">▶</div>
+    </div>
+    <div class="work-info">
+     <h3>ادیت ریلز</h3>
+     <p>تدوین ویدئوهای شبکه‌های اجتماعی</p>
+    </div>
+   </article>
+
+   <article class="work" data-category="gaming">
+    <div class="work-media">
+     <div class="play">▶</div>
+    </div>
+    <div class="work-info">
+     <h3>ادیت گیمینگ</h3>
+     <p>ریتم، افکت و تدوین سینمایی</p>
+    </div>
+   </article>
+
+   <article class="work" data-category="industrial">
+    <div class="work-media">
+     <div class="play">▶</div>
+    </div>
+    <div class="work-info">
+     <h3>ادیت صنعتی</h3>
+     <p>معرفی محصولات و برندها</p>
+    </div>
+   </article>
+
+   <article class="work" data-category="motion">
+    <div class="work-media">
+     <div class="play">▶</div>
+    </div>
+    <div class="work-info">
+     <h3>موشن گرافیک</h3>
+     <p>انیمیشن و جلوه‌های بصری</p>
+    </div>
+   </article>
+
+   <article class="work" data-category="reels">
+    <div class="work-media">
+     <div class="play">▶</div>
+    </div>
+    <div class="work-info">
+     <h3>تدوین تبلیغاتی</h3>
+     <p>ساخت محتوای جذاب تبلیغاتی</p>
+    </div>
+   </article>
+
+   <article class="work" data-category="gaming">
+    <div class="work-media">
+     <div class="play">▶</div>
+    </div>
+    <div class="work-info">
+     <h3>ادیت سینمایی</h3>
+     <p>رنگ و نورپردازی حرفه‌ای</p>
+    </div>
+   </article>
+
+  </div>
+ </div>
+</section>
+
+<section class="section" id="services">
+ <div class="container">
+  <div class="section-head">
+   <small>WHAT I DO</small>
+   <h2>خدمات <span class="gradient">من</span></h2>
+   <p>از یک ایده ساده تا یک خروجی حرفه‌ای.</p>
+  </div>
+
+  <div class="services-grid">
+   <div class="service">
+    <div class="service-icon">🎬</div>
+    <h3>تدوین ریلز</h3>
+    <p>تدوین جذاب برای اینستاگرام و شبکه‌های اجتماعی.</p>
+   </div>
+   <div class="service">
+    <div class="service-icon">🎮</div>
+    <h3>ادیت گیمینگ</h3>
+    <p>ساخت ویدئوهای گیمینگ با افکت و ریتم حرفه‌ای.</p>
+   </div>
+   <div class="service">
+    <div class="service-icon">✨</div>
+    <h3>موشن گرافیک</h3>
+    <p>ساخت انیمیشن‌های گرافیکی و جلوه‌های بصری.</p>
+   </div>
+   <div class="service">
+    <div class="service-icon">📽️</div>
+    <h3>تبلیغاتی</h3>
+    <p>تولید و تدوین ویدئوهای تبلیغاتی برندها.</p>
+   </div>
+   <div class="service">
+    <div class="service-icon">🏭</div>
+    <h3>صنعتی</h3>
+    <p>معرفی محصولات، تجهیزات و فرایندهای صنعتی.</p>
+   </div>
+   <div class="service">
+    <div class="service-icon">🎨</div>
+    <h3>اصلاح رنگ</h3>
+    <p>اصلاح رنگ و نور برای ایجاد حس سینمایی.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="about">
+ <div class="container">
+  <div class="about">
+   <div>
+    <h2>درباره <span class="gradient">KY.frame</span></h2>
+    <p>
+     من یک تدوینگر ویدئو هستم که با ترکیب خلاقیت،
+     تکنیک و جزئیات، ایده‌ها رو به تصویر تبدیل می‌کنم.
+     <br>
+     هدف من ساخت ویدئوهایی متفاوت، جذاب و تأثیرگذاره.
+    </p>
+   </div>
+   <div class="about-box">KY.frame</div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="contact">
+ <div class="container">
+  <div class="contact">
+   <h2>آماده‌ای شروع کنیم؟</h2>
+   <p>برای سفارش تدوین یا همکاری با من در ارتباط باش.</p>
+   <a class="btn" href="https://t.me/KY_frame">ارتباط و ثبت سفارش</a>
+
+   <div class="socials">
+    <a href="https://instagram.com/KY.frame">اینستاگرام</a>
+    <a href="https://t.me/KYEframe">کانال تلگرام</a>
+    <a href="https://t.me/KY_frame">ارتباط مستقیم</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="container">
+  ساخته شده با خلاقیت توسط <strong>KY.frame</strong>
+  <br><br>
+  © 2026 تمام حقوق محفوظ است.
+ </div>
+</footer>
+
+<script>
+const filters = document.querySelectorAll('.filter');
+const works = document.querySelectorAll('.work');
+
+filters.forEach(button => {
+ button.addEventListener('click', () => {
+  filters.forEach(item => item.classList.remove('active'));
+  button.classList.add('active');
+
+  const category = button.dataset.filter;
+
+  works.forEach(work => {
+   work.classList.toggle(
+    'hidden',
+    category !== 'all' && work.dataset.category !== category
+   );
+  });
+ });
+});
+</script>
+
+</body>
+</html>
