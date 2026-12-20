@@ -2,1105 +2,929 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080710">
-
-<title>KY.frame | تدوین حرفه‌ای ویدئو</title>
-
-<meta name="description" content="KY.frame؛ تدوین تخصصی ریلز اینستاگرامی، ویدئوهای تبلیغاتی، گیمینگ و محتوای خلاقانه توسط یوسف عدالتی.">
-<meta name="keywords" content="KY.frame, تدوین ویدئو, ادیت ریلز, تدوینگر مشهد, ادیت اینستاگرام">
-<meta name="author" content="Yousef Edalati">
-
-<meta property="og:title" content="KY.frame | Video Editing">
-<meta property="og:description" content="تدوین ویدئو، با نگاهی متفاوت">
-<meta property="og:type" content="website">
-<meta property="og:image" content="07f42e11-b4fd-455a-b234-83a6bba93e9a.png">
-
-<link rel="icon" href="07f42e11-b4fd-455a-b234-83a6bba93e9a.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<style>
-:root {
-  --bg:#080710;
-  --bg2:#0d0b18;
-  --card:#12101f;
-  --purple:#9b5cff;
-  --blue:#35c8ff;
-  --pink:#ff4fc8;
-  --text:#f7f4ff;
-  --muted:#a9a3ba;
-  --border:rgba(177,117,255,.19);
-  --gradient:linear-gradient(110deg,#35c8ff,#9b5cff,#ff4fc8);
-}
-
-* {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
-}
-
-html {
-  scroll-behavior:smooth;
-  scroll-padding-top:90px;
-}
-
-body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:'Vazirmatn',sans-serif;
-  line-height:1.9;
-  overflow-x:hidden;
-}
-
-body::before {
-  content:"";
-  position:fixed;
-  inset:0;
-  z-index:-1;
-  pointer-events:none;
-  background:
-    radial-gradient(circle at 10% 10%,#6228a51c,transparent 35%),
-    radial-gradient(circle at 90% 45%,#087ca51a,transparent 35%);
-}
-
-a {
-  text-decoration:none;
-  color:inherit;
-}
-
-button {
-  font-family:inherit;
-}
-
-.container {
-  width:min(1120px,90%);
-  margin:auto;
-}
-
-.gradient-text {
-  background:var(--gradient);
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
-}
-
-.muted {
-  color:var(--muted);
-}
-
-section {
-  padding:100px 0;
-  position:relative;
-}
-
-/* HEADER */
-
-header {
-  position:sticky;
-  top:0;
-  z-index:1000;
-  background:rgba(8,7,16,.88);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--border);
-}
-
-.nav {
-  min-height:82px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-}
-
-.logo-area {
-  display:flex;
-  align-items:center;
-  gap:12px;
-}
-
-.logo-img {
-  width:49px;
-  height:49px;
-  object-fit:contain;
-}
-
-.logo-name {
-  font-size:23px;
-  font-weight:900;
-}
-
-.nav-links {
-  display:flex;
-  align-items:center;
-  gap:22px;
-  font-size:13px;
-}
-
-.nav-links a {
-  color:var(--muted);
-  transition:.3s;
-}
-
-.nav-links a:hover {
-  color:var(--blue);
-}
-
-.nav-cta {
-  background:var(--gradient);
-  color:white!important;
-  padding:8px 17px;
-  border-radius:10px;
-}
-
-.menu-btn {
-  display:none;
-  background:#171326;
-  color:white;
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:8px 14px;
-  font-size:20px;
-  cursor:pointer;
-}
-
-/* HERO */
-
-.hero {
-  min-height:700px;
-  display:flex;
-  align-items:center;
-  text-align:center;
-  overflow:hidden;
-  background:
-    radial-gradient(ellipse at 50% 35%,#54248b35,transparent 55%),
-    radial-gradient(ellipse at 10% 90%,#087ba52b,transparent 40%);
-}
-
-.hero-content {
-  max-width:850px;
-  margin:auto;
-  padding:80px 0;
-  position:relative;
-  z-index:1;
-}
-
-.hero-label {
-  display:inline-block;
-  padding:7px 18px;
-  border:1px solid #8952d6;
-  border-radius:40px;
-  color:#d8bdff;
-  background:#9b5cff12;
-  font-size:12px;
-  letter-spacing:1px;
-}
-
-.hero-logo {
-  display:block;
-  width:min(300px,70%);
-  height:auto;
-  max-height:250px;
-  object-fit:contain;
-  margin:25px auto 10px;
-  filter:drop-shadow(0 0 30px #9b5cff55);
-}
-
-.hero h1 {
-  font-size:clamp(45px,8vw,80px);
-  font-weight:900;
-  line-height:1.3;
-}
-
-.hero h2 {
-  font-size:clamp(19px,3vw,29px);
-  margin:12px 0;
-}
-
-.hero p {
-  max-width:650px;
-  margin:20px auto;
-  color:var(--muted);
-  font-size:15px;
-}
-
-.hero-actions {
-  margin-top:30px;
-}
-
-.btn {
-  display:inline-flex;
-  justify-content:center;
-  align-items:center;
-  gap:8px;
-  padding:12px 24px;
-  border-radius:12px;
-  background:var(--gradient);
-  color:white;
-  font-weight:700;
-  font-size:14px;
-  border:1px solid transparent;
-  transition:.3s;
-  cursor:pointer;
-}
-
-.btn:hover {
-  transform:translateY(-4px);
-  box-shadow:0 10px 35px #9b5cff55;
-}
-
-.btn-outline {
-  background:transparent;
-  border-color:#6d54a0;
-  color:#d8bdff;
-}
-
-.hero-bottom {
-  margin-top:55px;
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:30px;
-}
-
-.hero-stat {
-  min-width:120px;
-}
-
-.hero-stat strong {
-  display:block;
-  font-size:25px;
-  color:var(--blue);
-}
-
-.hero-stat small {
-  color:var(--muted);
-}
-
-/* SECTION HEADINGS */
-
-.section-heading {
-  text-align:center;
-  margin-bottom:45px;
-}
-
-.section-heading .eyebrow {
-  color:var(--blue);
-  font-size:12px;
-  letter-spacing:2px;
-  font-weight:700;
-}
-
-.section-heading h2 {
-  font-size:clamp(27px,5vw,38px);
-  margin:8px 0;
-}
-
-.section-heading p {
-  max-width:680px;
-  margin:auto;
-  color:var(--muted);
-  font-size:14px;
-}
-
-/* PORTFOLIO */
-
-.portfolio-section {
-  background:linear-gradient(180deg,transparent,#100d1d 50%,transparent);
-}
-
-.filters {
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-bottom:35px;
-}
-
-.filter-btn {
-  padding:8px 18px;
-  background:#171326;
-  border:1px solid var(--border);
-  border-radius:30px;
-  color:var(--muted);
-  cursor:pointer;
-  transition:.3s;
-}
-
-.filter-btn.active,
-.filter-btn:hover {
-  background:var(--gradient);
-  color:white;
-  border-color:transparent;
-}
-
-.portfolio-grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:22px;
-}
-
-.video-card {
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:19px;
-  overflow:hidden;
-  transition:.35s;
-}
-
-.video-card:hover {
-  transform:translateY(-7px);
-  border-color:var(--purple);
-  box-shadow:0 12px 40px #9b5cff20;
-}
-
-.video-card video {
-  display:block;
-  width:100%;
-  aspect-ratio:9/16;
-  max-height:440px;
-  background:#000;
-  object-fit:contain;
-}
-
-.video-info {
-  padding:15px;
-}
-
-.video-info h3 {
-  font-size:15px;
-}
-
-.video-info p {
-  font-size:12px;
-  color:var(--muted);
-  margin-top:4px;
-}
-
-.more-work {
-  text-align:center;
-  margin-top:45px;
-  padding:30px;
-  background:#151024;
-  border:1px solid var(--border);
-  border-radius:18px;
-}
-
-.more-work p {
-  color:var(--muted);
-  margin-bottom:17px;
-}
-
-/* SERVICES */
-
-.services-grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:20px;
-}
-
-.service-card {
-  padding:27px;
-  background:linear-gradient(145deg,#171327,#100e19);
-  border:1px solid var(--border);
-  border-radius:18px;
-  transition:.3s;
-}
-
-.service-card:hover {
-  transform:translateY(-6px);
-  border-color:var(--purple);
-  box-shadow:0 10px 30px #9b5cff15;
-}
-
-.service-icon {
-  font-size:32px;
-  margin-bottom:12px;
-}
-
-.service-card h3 {
-  font-size:17px;
-  margin-bottom:8px;
-}
-
-.service-card p {
-  font-size:13px;
-  color:var(--muted);
-}
-
-.notice {
-  margin-top:28px;
-  padding:20px;
-  background:#291329;
-  border-right:4px solid var(--pink);
-  border-radius:12px;
-  color:#f7c7ed;
-  font-size:14px;
-}
-
-/* ABOUT */
-
-.about-wrapper {
-  display:grid;
-  grid-template-columns:1fr 1.5fr;
-  gap:35px;
-  align-items:center;
-}
-
-.about-visual {
-  min-height:350px;
-  background:
-    radial-gradient(circle,#7635b34c,transparent 65%),
-    #12101f;
-  border:1px solid var(--border);
-  border-radius:25px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:30px;
-}
-
-.about-visual img {
-  width:100%;
-  max-width:250px;
-  object-fit:contain;
-  filter:drop-shadow(0 0 25px #9b5cff44);
-}
-
-.about-content {
-  padding:30px;
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:20px;
-}
-
-.about-content h3 {
-  font-size:25px;
-}
-
-.about-content p {
-  color:var(--muted);
-  margin-top:14px;
-  font-size:14px;
-}
-
-.about-content strong {
-  color:var(--blue);
-}
-
-.about-tags {
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-top:22px;
-}
-
-.about-tags span {
-  padding:6px 13px;
-  border:1px solid var(--border);
-  border-radius:30px;
-  font-size:12px;
-  color:#d9c9ff;
-}
-
-/* WORK PROCESS */
-
-.process-grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-  gap:18px;
-}
-
-.process-card {
-  background:var(--card);
-  border:1px solid var(--border);
-  padding:25px;
-  border-radius:17px;
-  text-align:center;
-}
-
-.process-number {
-  width:45px;
-  height:45px;
-  margin:0 auto 15px;
-  display:grid;
-  place-items:center;
-  border-radius:50%;
-  background:var(--gradient);
-  font-weight:900;
-}
-
-.process-card h3 {
-  font-size:16px;
-}
-
-.process-card p {
-  font-size:12px;
-  color:var(--muted);
-  margin-top:7px;
-}
-
-/* PRICING */
-
-.pricing-box {
-  max-width:850px;
-  margin:auto;
-  padding:35px;
-  background:linear-gradient(140deg,#191329,#100e19);
-  border:1px solid #7950b4;
-  border-radius:22px;
-}
-
-.pricing-box h3 {
-  font-size:22px;
-  margin-bottom:12px;
-}
-
-.pricing-box p {
-  color:var(--muted);
-  font-size:14px;
-}
-
-.pricing-list {
-  list-style:none;
-  margin:22px 0;
-}
-
-.pricing-list li {
-  padding:8px 0;
-  border-bottom:1px solid #ffffff0d;
-  color:#d5cfe5;
-  font-size:14px;
-}
-
-.pricing-list li::before {
-  content:"✦";
-  color:var(--blue);
-  margin-left:10px;
-}
-
-.pricing-callout {
-  background:#25152e;
-  padding:18px;
-  border-radius:12px;
-  color:#e9d7ff;
-  margin-top:20px;
-  font-size:14px;
-}
-
-/* FAQ */
-
-.faq-list {
-  max-width:800px;
-  margin:auto;
-}
-
-.faq-item {
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:13px;
-  margin-bottom:13px;
-  overflow:hidden;
-}
-
-.faq-question {
-  width:100%;
-  background:transparent;
-  color:var(--text);
-  border:0;
-  padding:18px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  text-align:right;
-  cursor:pointer;
-  font-size:14px;
-}
-
-.faq-answer {
-  display:none;
-  padding:0 18px 18px;
-  color:var(--muted);
-  font-size:13px;
-}
-
-.faq-item.open .faq-answer {
-  display:block;
-}
-
-.faq-item.open .faq-question {
-  color:var(--blue);
-}
-
-/* CONTACT */
-
-.contact-grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
-  gap:18px;
-}
-
-.contact-card {
-  display:block;
-  text-align:center;
-  padding:25px 15px;
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:17px;
-  transition:.3s;
-}
-
-.contact-card:hover {
-  transform:translateY(-5px);
-  border-color:var(--blue);
-}
-
-.contact-icon {
-  font-size:29px;
-  margin-bottom:8px;
-}
-
-.contact-card h3 {
-  font-size:15px;
-}
-
-.contact-card p {
-  font-size:12px;
-  color:var(--muted);
-}
-
-.phone-box {
-  margin-top:30px;
-  padding:30px;
-  text-align:center;
-  background:#191127;
-  border:1px solid #7c4db4;
-  border-radius:20px;
-}
-
-.phone-box h3 {
-  color:var(--pink);
-  font-size:21px;
-}
-
-.phone-box p {
-  color:var(--muted);
-  font-size:13px;
-  margin:8px 0;
-}
-
-.phone-number {
-  display:block;
-  direction:ltr;
-  color:var(--blue);
-  font-size:28px;
-  font-weight:900;
-  margin:10px;
-}
-
-/* FOOTER */
-
-footer {
-  background:#05040a;
-  border-top:1px solid var(--border);
-  padding:50px 0 25px;
-  text-align:center;
-}
-
-.footer-logo {
-  width:85px;
-  height:85px;
-  object-fit:contain;
-  margin-bottom:10px;
-}
-
-.footer-name {
-  font-size:25px;
-  font-weight:900;
-}
-
-.footer-text {
-  color:var(--muted);
-  font-size:13px;
-  margin:10px 0 22px;
-}
-
-.footer-links {
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:20px;
-  font-size:13px;
-  color:var(--muted);
-}
-
-.footer-links a:hover {
-  color:var(--blue);
-}
-
-.copyright {
-  border-top:1px solid #ffffff10;
-  margin-top:30px;
-  padding-top:20px;
-  font-size:11px;
-  color:#777184;
-}
-
-/* FLOATING BUTTONS */
-
-.floating-contact {
-  position:fixed;
-  left:20px;
-  bottom:22px;
-  z-index:900;
-  width:53px;
-  height:53px;
-  display:grid;
-  place-items:center;
-  border-radius:50%;
-  background:var(--gradient);
-  color:white;
-  font-size:23px;
-  box-shadow:0 0 25px #9b5cff55;
-}
-
-.back-top {
-  position:fixed;
-  right:20px;
-  bottom:22px;
-  z-index:900;
-  width:43px;
-  height:43px;
-  border:1px solid var(--border);
-  border-radius:50%;
-  background:#171326;
-  color:white;
-  font-size:20px;
-  cursor:pointer;
-  opacity:0;
-  pointer-events:none;
-  transition:.3s;
-}
-
-.back-top.show {
-  opacity:1;
-  pointer-events:auto;
-}
-
-/* ANIMATION */
-
-.reveal {
-  opacity:0;
-  transform:translateY(25px);
-  transition:opacity .7s,transform .7s;
-}
-
-.reveal.visible {
-  opacity:1;
-  transform:translateY(0);
-}
-
-/* RESPONSIVE */
-
-@media(max-width:850px) {
-  .menu-btn {
-    display:block;
-  }
-
-  .nav-links {
-    display:none;
-    position:absolute;
-    top:82px;
-    right:0;
-    left:0;
-    padding:20px;
-    background:#100e19;
-    border-bottom:1px solid var(--border);
-    flex-direction:column;
-    align-items:stretch;
-    text-align:center;
-  }
-
-  .nav-links.active {
-    display:flex;
-  }
-
-  .about-wrapper {
-    grid-template-columns:1fr;
-  }
-
-  .about-visual {
-    min-height:240px;
-  }
-
-  .about-visual img {
-    max-width:180px;
-  }
-}
-
-@media(max-width:550px) {
-  section {
-    padding:70px 0;
-  }
-
-  .hero {
-    min-height:600px;
-  }
-
-  .hero-content {
-    padding:60px 0;
-  }
-
-  .hero-bottom {
-    gap:18px;
-  }
-
-  .hero-stat {
-    min-width:95px;
-  }
-
-  .hero-stat strong {
-    font-size:21px;
-  }
-
-  .section-heading {
-    margin-bottom:30px;
-  }
-
-  .pricing-box {
-    padding:23px;
-  }
-
-  .portfolio-grid {
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:12px;
-  }
-
-  .video-info {
-    padding:10px;
-  }
-
-  .video-info h3 {
-    font-size:12px;
-  }
-
-  .video-info p {
-    font-size:10px;
-  }
-
-  .floating-contact {
-    left:13px;
-    bottom:15px;
-  }
-
-  .back-top {
-    right:13px;
-    bottom:15px;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090812">
+
+  <title>KY.frame | تدوین ویدئو</title>
+  <meta name="description" content="نمونه‌کارهای تدوین ویدئو KY.frame؛ تدوین ریلز، ویدئوهای تبلیغاتی، گیمینگ و محتوای شبکه‌های اجتماعی.">
+  <meta property="og:title" content="KY.frame | تدوین ویدئو">
+  <meta property="og:description" content="تدوین ویدئو، با نگاهی متفاوت">
+  <meta property="og:image" content="07f42e11-b4fd-455a-b234-83a6bba93e9a.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #090812;
+      --card: rgba(255,255,255,.045);
+      --text: #f7f4ff;
+      --muted: #aaa5bd;
+      --purple: #9b5cff;
+      --pink: #ff4fc8;
+      --blue: #36c9ff;
+      --border: rgba(255,255,255,.1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background:
+        radial-gradient(circle at 10% 10%, rgba(155,92,255,.13), transparent 30%),
+        radial-gradient(circle at 90% 35%, rgba(54,201,255,.09), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      line-height: 1.8;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    .container {
+      width: min(1150px, 90%);
+      margin: auto;
+    }
+
+    .gradient-text {
+      background: linear-gradient(90deg, var(--blue), var(--purple), var(--pink));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .section {
+      padding: 100px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .section-title span {
+      color: var(--pink);
+      font-size: 13px;
+      letter-spacing: 2px;
+      font-weight: 800;
+    }
+
+    .section-title h2 {
+      font-size: clamp(26px, 4vw, 38px);
+      margin-top: 8px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* Header */
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(9,8,18,.82);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .navbar {
+      height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 23px;
+      font-weight: 900;
+      direction: ltr;
+    }
+
+    .brand img {
+      width: 43px;
+      height: 43px;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 14px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--pink);
+    }
+
+    .nav-contact {
+      padding: 9px 19px;
+      border: 1px solid var(--purple);
+      border-radius: 30px;
+      color: white !important;
+    }
+
+    .menu-btn {
+      display: none;
+      border: 1px solid var(--border);
+      color: white;
+      background: var(--card);
+      padding: 8px 13px;
+      border-radius: 10px;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 130px 0 80px;
+      position: relative;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .hero-logo {
+      width: 125px;
+      height: 125px;
+      object-fit: contain;
+      margin-bottom: 25px;
+      filter: drop-shadow(0 0 30px rgba(155,92,255,.35));
+    }
+
+    .hero-label {
+      display: inline-block;
+      border: 1px solid rgba(155,92,255,.4);
+      background: rgba(155,92,255,.1);
+      padding: 7px 18px;
+      border-radius: 30px;
+      color: #d8baff;
+      font-size: 13px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 75px);
+      font-weight: 900;
+      line-height: 1.3;
+    }
+
+    .hero h1 span {
+      display: block;
+    }
+
+    .hero-description {
+      color: var(--muted);
+      max-width: 650px;
+      margin: 23px auto 30px;
+      font-size: 16px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 13px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      padding: 12px 25px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: .3s;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      color: white;
+      background: linear-gradient(110deg, var(--purple), var(--pink));
+      box-shadow: 0 8px 30px rgba(155,92,255,.25);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--border);
+      color: white;
+      background: rgba(255,255,255,.04);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 30px rgba(155,92,255,.2);
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      filter: blur(120px);
+      opacity: .15;
+      pointer-events: none;
+    }
+
+    .glow-one {
+      background: var(--purple);
+      top: 20%;
+      right: -150px;
+    }
+
+    .glow-two {
+      background: var(--pink);
+      bottom: 5%;
+      left: -150px;
+    }
+
+    /* Portfolio */
+
+    .portfolio-filters {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 35px;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--border);
+      color: var(--muted);
+      background: var(--card);
+      padding: 9px 20px;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      color: white;
+      border-color: var(--purple);
+      background: rgba(155,92,255,.17);
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .project-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      transition: .35s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(155,92,255,.6);
+      box-shadow: 0 15px 45px rgba(0,0,0,.3);
+    }
+
+    .video-box {
+      position: relative;
+      background: #050509;
+      aspect-ratio: 9 / 16;
+      overflow: hidden;
+    }
+
+    .video-box video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .project-info {
+      padding: 17px;
+    }
+
+    .project-info h3 {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .project-info p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Services */
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .service-card {
+      padding: 28px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      transition: .3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--purple);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: rgba(155,92,255,.15);
+      font-size: 23px;
+      margin-bottom: 18px;
+    }
+
+    .service-card h3 {
+      font-size: 17px;
+      margin-bottom: 9px;
+    }
+
+    .service-card p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* About */
+
+    .about-box {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 50px;
+      align-items: center;
+      background: linear-gradient(135deg, rgba(155,92,255,.1), rgba(54,201,255,.04));
+      border: 1px solid var(--border);
+      padding: 45px;
+      border-radius: 25px;
+    }
+
+    .about-visual {
+      min-height: 280px;
+      display: grid;
+      place-items: center;
+      border-radius: 20px;
+      background:
+        radial-gradient(circle, rgba(155,92,255,.25), transparent 65%),
+        #100e1c;
+      border: 1px solid rgba(155,92,255,.2);
+    }
+
+    .about-visual img {
+      width: 150px;
+      max-width: 70%;
+      object-fit: contain;
+      filter: drop-shadow(0 0 25px rgba(155,92,255,.4));
+    }
+
+    .about-text h2 {
+      font-size: 30px;
+      margin-bottom: 15px;
+    }
+
+    .about-text p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 13px;
+    }
+
+    .about-points {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .about-points span {
+      padding: 7px 13px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      font-size: 12px;
+    }
+
+    /* Process */
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .process-card {
+      padding: 24px 18px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--card);
+      text-align: center;
+    }
+
+    .process-number {
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--purple);
+      direction: ltr;
+    }
+
+    .process-card h3 {
+      font-size: 16px;
+      margin: 8px 0;
+    }
+
+    .process-card p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* Pricing */
+
+    .pricing-box {
+      max-width: 750px;
+      margin: auto;
+      padding: 35px;
+      text-align: center;
+      background: linear-gradient(135deg, rgba(155,92,255,.12), rgba(255,79,200,.06));
+      border: 1px solid rgba(155,92,255,.3);
+      border-radius: 22px;
+    }
+
+    .pricing-box h3 {
+      font-size: 23px;
+      margin-bottom: 12px;
+    }
+
+    .pricing-box p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 22px;
+    }
+
+    .pricing-tags {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 25px;
+    }
+
+    .pricing-tags span {
+      padding: 8px 15px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid var(--border);
+      border-radius: 30px;
+      font-size: 12px;
+    }
+
+    /* FAQ */
+
+    .faq-list {
+      max-width: 800px;
+      margin: auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      text-align: right;
+      padding: 17px 20px;
+      color: white;
+      background: transparent;
+      border: 0;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .faq-item.open .faq-question span {
+      color: var(--pink);
+    }
+
+    /* Contact */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .contact-card {
+      padding: 25px 18px;
+      text-align: center;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      transition: .3s;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--pink);
+    }
+
+    .contact-card .service-icon {
+      margin: 0 auto 14px;
+    }
+
+    .contact-card h3 {
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .contact-card p {
+      color: var(--muted);
+      font-size: 12px;
+      direction: ltr;
+    }
+
+    .contact-note {
+      text-align: center;
+      color: var(--muted);
+      margin-top: 25px;
+      font-size: 13px;
+    }
+
+    /* Footer */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      background: rgba(0,0,0,.15);
+    }
+
+    .footer-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-content p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-brand {
+      font-size: 20px;
+      font-weight: 900;
+      direction: ltr;
+    }
+
+    .footer-slogan {
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 4px;
+    }
+
+    .back-top {
+      position: fixed;
+      left: 20px;
+      bottom: 20px;
+      width: 43px;
+      height: 43px;
+      border: 1px solid var(--border);
+      background: rgba(155,92,255,.8);
+      color: white;
+      border-radius: 13px;
+      font-size: 20px;
+      cursor: pointer;
+      display: none;
+      z-index: 500;
+    }
+
+    .back-top.show {
+      display: block;
+    }
+
+    /* Responsive */
+
+    @media(max-width: 900px) {
+      .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-box {
+        grid-template-columns: 1fr;
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media(max-width: 650px) {
+      .navbar {
+        height: 68px;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        right: 0;
+        width: 100%;
+        padding: 20px 5%;
+        background: #100e1c;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 17px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 5px 0;
+      }
+
+      .hero {
+        min-height: 90vh;
+      }
+
+      .hero-logo {
+        width: 100px;
+        height: 100px;
+      }
+
+      .hero-description {
+        font-size: 14px;
+      }
+
+      .section {
+        padding: 75px 0;
+      }
+
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: auto;
+      }
+
+      .services-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-box {
+        padding: 22px;
+        gap: 25px;
+      }
+
+      .about-visual {
+        min-height: 200px;
+      }
+
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .pricing-box {
+        padding: 25px 18px;
+      }
+
+      .footer-content {
+        justify-content: center;
+        text-align: center;
+      }
+    }
+
+    @media(max-width: 380px) {
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
+  <header>
+    <div class="container navbar">
 
-<header>
-  <div class="container nav">
-
-    <a href="#home" class="logo-area">
-      <img class="logo-img" src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame">
-      <span class="logo-name gradient-text">KY.frame</span>
-    </a>
-
-    <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">خانه</a>
-      <a href="#portfolio">نمونه‌کارها</a>
-      <a href="#services">خدمات</a>
-      <a href="#about">درباره من</a>
-      <a href="#process">مراحل سفارش</a>
-      <a href="#pricing">تعرفه‌ها</a>
-      <a href="#faq">سؤالات متداول</a>
-      <a href="#contact" class="nav-cta">ثبت سفارش</a>
-    </nav>
-
-  </div>
-</header>
-
-<main>
-
-<!-- HERO -->
-
-<section class="hero" id="home">
-  <div class="container hero-content reveal">
-
-    <span class="hero-label">VIDEO EDITING • CREATIVE CONTENT</span>
-
-    <img class="hero-logo"
-      src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png"
-      alt="لوگوی KY.frame">
-
-    <h1 class="gradient-text">KY.frame</h1>
-
-    <h2>تدوین ویدئو، با نگاهی متفاوت</h2>
-
-    <p>
-      اینجا دنیای تصویر، خلاقیت و تدوینه.
-      من در KY.frame تلاش می‌کنم هر ویدئو رو
-      به تجربه‌ای جذاب، متفاوت و متناسب با هویت پروژه تبدیل کنم.
-    </p>
-
-    <div class="hero-actions">
-      <a href="#portfolio" class="btn">مشاهده نمونه‌کارها ↙</a>
-      <a href="https://t.me/KY_frame" target="_blank" rel="noopener noreferrer" class="btn btn-outline">شروع همکاری</a>
-    </div>
-
-    <div class="hero-bottom">
-      <div class="hero-stat">
-        <strong>۲+</strong>
-        <small>سال تجربه تدوین</small>
-      </div>
-      <div class="hero-stat">
-        <strong>VIDEO</strong>
-        <small>تخصص در تدوین ویدئو</small>
-      </div>
-      <div class="hero-stat">
-        <strong>KY</strong>
-        <small>هویت خلاقانه</small>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- PORTFOLIO -->
-
-<section class="portfolio-section" id="portfolio">
-  <div class="container">
-
-    <div class="section-heading reveal">
-      <span class="eyebrow">MY PORTFOLIO</span>
-      <h2>نمونه‌کارهای <span class="gradient-text">من</span></h2>
-      <p>
-        نمونه‌ای از پروژه‌های تدوین ریلز اینستاگرامی من.
-        هر ویدئو با توجه به موضوع، مخاطب و سبک موردنظر تدوین شده است.
-      </p>
-    </div>
-
-    <div class="filters reveal">
-      <button class="filter-btn active" data-filter="all">همه نمونه‌کارها</button>
-      <button class="filter-btn" data-filter="reels">ادیت ریلز</button>
-    </div>
-
-    <div class="portfolio-grid">
-
-      <article class="video-card reveal" data-category="reels">
-        <video controls playsinline preload="metadata">
-          <source src="videos/VID_20261218_015445_294.mp4" type="video/mp4">
-          مرورگر شما از پخش ویدئو پشتیبانی نمی‌کند.
-        </video>
-        <div class="video-info">
-          <h3>نمونه تدوین اول</h3>
-          <p>Instagram Reels Editing</p>
-        </div>
-      </article>
-
-      <article class="video-card reveal" data-category="reels">
-        <video controls playsinline preload="metadata">
-          <source src="videos/VID_20261217_225741_418.mp4" type="video/mp4">
-        </video>
-        <div class="video-info">
-          <h3>نمونه تدوین دوم</h3>
-          <p>Instagram Reels Editing</p>
-        </div>
-      </article>
-
-      <article class="video-card reveal" data-category="reels">
-        <video controls playsinline preload="metadata">
-          <source src="videos/VID_20261218_015317_511.mp4" type="video/mp4">
-        </video>
-        <div class="video-info">
-          <h3>نمونه تدوین سوم</h3>
-          <p>Instagram Reels Editing</p>
-        </div>
-      </article>
-
-      <article class="video-card reveal" data-category="reels">
-        <video controls playsinline preload="metadata">
-          <source src="videos/VID_20261218_181827_686.mp4" type="video/mp4">
-        </video>
-        <div class="video-info">
-          <h3>نمونه تدوین چهارم</h3>
-          <p>Instagram Reels Editing</p>
-        </div>
-      </article>
-
-      <article class="video-card reveal" data-category="reels">
-        <video controls playsinline preload="metadata">
-          <source src="videos/VID_20261218_181839_870.mp4" type="video/mp4">
-        </video>
-        <div class="video-info">
-          <h3>نمونه تدوین پنجم</h3>
-          <p>Instagram Reels Editing</p>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="more-work reveal">
-      <h3>به دنبال نمونه‌کارهای بیشتر هستید؟</h3>
-      <p>
-        برای مشاهده نمونه‌کارهای جدیدتر و فعالیت‌های من،
-        پیج اینستاگرام KY.frame رو دنبال کنید.
-      </p>
-      <a href="https://instagram.com/KY.frame" target="_blank" rel="noopener noreferrer" class="btn">
-        مشاهده پیج اینستاگرام
+      <a href="#home" class="brand">
+        <img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame Logo">
+        <span class="gradient-text">KY.frame</span>
       </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">خانه</a></li>
+        <li><a href="#portfolio">نمونه‌کارها</a></li>
+        <li><a href="#services">خدمات</a></li>
+        <li><a href="#about">درباره من</a></li>
+        <li><a href="#pricing">تعرفه‌ها</a></li>
+        <li><a href="#contact" class="nav-contact">ارتباط با من</a></li>
+      </ul>
+
     </div>
+  </header>
 
-  </div>
-</section>
+  <section class="hero" id="home">
+    <div class="hero-glow glow-one"></div>
+    <div class="hero-glow glow-two"></div>
 
-<!-- SERVICES -->
+    <div class="container hero-content">
 
-<section id="services">
-  <div class="container">
+      <img
+        src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png"
+        alt="لوگوی KY.frame"
+        class="hero-logo"
+      >
 
-    <div class="section-heading reveal">
-      <span class="eyebrow">WHAT I DO</span>
-      <h2>خدمات <span class="gradient-text">تدوین ویدئو</span></h2>
-      <p>تمرکز من روی خلق محتوای ویدئویی جذاب و حرفه‌ای است.</p>
+      <div class="hero-label">VIDEO EDITOR • CONTENT CREATOR</div>
+
+      <h1>
+        هر ویدئو،
+        <span class="gradient-text">یک داستان متفاوت</span>
+      </h1>
+
+      <p class="hero-description">
+        به دنیای KY.frame خوش اومدی؛
+        جایی که تصویر، صدا و خلاقیت کنار هم قرار می‌گیرن
+        تا محتوایی متفاوت و تأثیرگذار خلق بشه.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary">مشاهده نمونه‌کارها</a>
+        <a href="#contact" class="btn btn-outline">شروع همکاری</a>
+      </div>
+
     </div>
+  </section>
 
-    <div class="services-grid">
+  <section class="section" id="portfolio">
+    <div class="container">
 
-      <article class="service-card reveal">
-        <div class="service-icon">🎬</div>
-        <h3>تدوین ریلز اینستاگرامی</h3>
-        <p>تدوین ویدئوهای کوتاه، خلاقانه و جذاب برای شبکه‌های اجتماعی.</p>
-      </article>
+      <div class="section-title">
+        <span>MY WORKS</span>
+        <h2>نمونه‌کارهای <span class="gradient-text">من</span></h2>
+        <p>بخشی از پروژه‌ها و ویدئوهای تدوین‌شده توسط KY.frame</p>
+      </div>
 
-      <article class="service-card reveal">
-        <div class="service-icon">📢</div>
-        <h3>ویدئوهای تبلیغاتی</h3>
-        <p>تدوین ویدئوهای تبلیغاتی و معرفی محصولات و خدمات.</p>
-      </article>
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">همه نمونه‌کارها</button>
+        <button class="filter-btn" data-filter="reels">تدوین ویدئو</button>
+      </div>
 
-      <article class="service-card reveal">
-        <div class="service-icon">🎮</div>
-        <h3>تدوین گیمینگ</h3>
-        <p>تدوین ویدئوهای گیمینگ با ریتم مناسب، افکت و جلوه‌های تصویری.</p>
-      </article>
+      <div class="portfolio-grid">
 
-      <article class="service-card reveal">
-        <div class="service-icon">🏭</div>
-        <h3>ویدئوهای صنعتی و تجاری</h3>
-        <p>تدوین محتوای ویدئویی برای معرفی کسب‌وکارها و فعالیت‌های تجاری.</p>
-      </article>
+        <article class="project-card" data-category="reels">
+          <div class="video-box">
+            <video controls playsinline preload="metadata">
+              <source src="videos/VID_20261218_015445_294.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="project-info">
+            <h3>نمونه تدوین اول</h3>
+            <p>تدوین ویدئو • KY.frame</p>
+          </div>
+        </article>
 
-      <article class="service-card reveal">
-        <div class="service-icon">✨<
+        <article class="project-card" data-category="reels">
+          <div class="video-box">
+            <video controls playsinline preload="metadata">
+              <source src="videos/VID_20261217_225741_418.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="project-info">
+            <h3>نمونه تدوین دوم</h3>
+            <p>تدوین ویدئو • KY.frame</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="reels">
+          <div class="video-box">
+            <video controls playsinline preload="metadata">
+              <source src="videos/VID_20261218_015317_511.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="project-info">
+            <h3>نمونه تدوین سوم</h3>
+            <p>تدوین ویدئو • KY.frame</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="reels">
+          <div class="video-box">
+            <video controls playsinline preload="metadata">
+              <source src="videos/VID_20261218_181827_686.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="project-info">
+            <h3>نمونه تدوین چهارم</h3>
+            <p>تدوین ویدئو • KY.frame</p>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="reels">
+          <div class="video-box">
+            <video controls playsinline preload="metadata">
+              <source src="videos/VID_20261218_181839_870.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="project-info">
+            <h3>نمونه تدوین پنجم</h3>
+            <p>تدوین ویدئو • KY.frame</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+
+      <div class="section-title">
+        <span>WHAT I DO</span>
+        <h2>خدمات <span class="gradient-text">تدوین ویدئو</span></h2>
+        <p>از ایده تا خروجی نهایی، برای متفاوت دیده شدن</p>
+      </div>
+
+      <div class="services-grid">
+
+        <div class="service-card">
+          <div class="service-icon">🎬</div>
+          <h3>تدوین ریلز اینستاگرام</h3>
+          <p>ساخت و تدوین ویدئوهای جذاب و متناسب با فضای شبکه‌های اجتماعی.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🎮</div>
