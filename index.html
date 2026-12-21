@@ -14,26 +14,26 @@
 
 <style>
 :root{
- --bg:#080811;
- --panel:#12121f;
- --muted:#a09eb4;
- --purple:#985cff;
- --pink:#ed56c5;
- --blue:#4abfff;
- --line:#ffffff1c;
- --grad:linear-gradient(110deg,#4abfff,#985cff 52%,#ed56c5);
+  --bg:#080811;
+  --panel:#12121f;
+  --muted:#a09eb4;
+  --purple:#985cff;
+  --pink:#ed56c5;
+  --blue:#4abfff;
+  --line:#ffffff1c;
+  --grad:linear-gradient(110deg,#4abfff,#985cff 52%,#ed56c5);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:85px}
 body{
- background:var(--bg);color:#f8f7ff;
- font-family:Vazirmatn,sans-serif;line-height:1.9;
- overflow-x:hidden
+  background:var(--bg);color:#f8f7ff;
+  font-family:Vazirmatn,sans-serif;line-height:1.9;
+  overflow-x:hidden
 }
 body:before{
- content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
- background:radial-gradient(ellipse at 8% 10%,#713cff20,transparent 35%),
- radial-gradient(ellipse at 90% 55%,#ed56c510,transparent 36%)
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 8% 10%,#713cff20,transparent 35%),
+  radial-gradient(ellipse at 90% 55%,#ed56c510,transparent 36%)
 }
 a{color:inherit;text-decoration:none}
 button{font:inherit}
@@ -41,8 +41,8 @@ img,video{max-width:100%;display:block}
 .container{width:min(1160px,calc(100% - 40px));margin:auto}
 .section{padding:90px 0}
 .gradient{
- background:var(--grad);background-clip:text;
- -webkit-background-clip:text;color:transparent
+  background:var(--grad);background-clip:text;
+  -webkit-background-clip:text;color:transparent
 }
 .eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--blue)}
 .section-head{text-align:center;margin:0 auto 38px}
@@ -50,8 +50,8 @@ img,video{max-width:100%;display:block}
 .section-head p{font-size:13px;color:var(--muted);margin-top:8px}
 
 header{
- position:sticky;top:0;z-index:50;background:#080811ed;
- backdrop-filter:blur(18px);border-bottom:1px solid var(--line)
+  position:sticky;top:0;z-index:50;background:#080811ed;
+  backdrop-filter:blur(18px);border-bottom:1px solid var(--line)
 }
 .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
 .brand{display:flex;align-items:center;gap:9px;font-size:22px;font-weight:900;white-space:nowrap}
@@ -60,9 +60,9 @@ header{
 .links a{font-size:12px;color:var(--muted)}
 .links a:hover{color:white}
 .btn{
- display:inline-flex;align-items:center;justify-content:center;
- border:0;border-radius:9px;padding:11px 19px;
- font-size:12px;font-weight:800;cursor:pointer;transition:.25s
+  display:inline-flex;align-items:center;justify-content:center;
+  border:0;border-radius:9px;padding:11px 19px;
+  font-size:12px;font-weight:800;cursor:pointer;transition:.25s
 }
 .primary{background:var(--grad);color:white}
 .primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px #985cff45}
@@ -70,15 +70,15 @@ header{
 .secondary:hover{border-color:var(--purple);background:#985cff18}
 .mobile{display:none;position:relative}
 .mobile summary{
- list-style:none;cursor:pointer;border:1px solid var(--line);
- border-radius:9px;padding:3px 12px;font-size:23px
+  list-style:none;cursor:pointer;border:1px solid var(--line);
+  border-radius:9px;padding:3px 12px;font-size:23px
 }
 .mobile summary::-webkit-details-marker{display:none}
 .mobile nav{
- position:absolute;top:52px;right:0;width:min(280px,85vw);
- padding:12px;background:#12121f;border:1px solid var(--line);
- border-radius:12px;display:flex;flex-direction:column;
- box-shadow:0 15px 40px #000b
+  position:absolute;top:52px;right:0;width:min(280px,85vw);
+  padding:12px;background:#12121f;border:1px solid var(--line);
+  border-radius:12px;display:flex;flex-direction:column;
+  box-shadow:0 15px 40px #000b
 }
 .mobile nav a{padding:10px 12px;border-radius:7px;font-size:13px}
 .mobile nav a:hover{background:#985cff20}
@@ -86,9 +86,9 @@ header{
 .hero{min-height:610px;display:flex;align-items:center;padding:65px 0}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}
 .tag{
- display:inline-flex;align-items:center;gap:9px;border:1px solid #985cff66;
- background:#985cff14;color:#d9c4ff;padding:7px 13px;
- border-radius:50px;font-size:10px
+  display:inline-flex;align-items:center;gap:9px;border:1px solid #985cff66;
+  background:#985cff14;color:#d9c4ff;padding:7px 13px;
+  border-radius:50px;font-size:10px
 }
 .dot{width:7px;height:7px;border-radius:50%;background:#54e5b1;box-shadow:0 0 12px #54e5b1}
 .hero h1{font-size:clamp(40px,6vw,74px);line-height:1.42;font-weight:900;letter-spacing:-2px;margin:22px 0 8px}
@@ -100,13 +100,13 @@ header{
 .stats span{font-size:10px;color:var(--muted)}
 .art{position:relative;min-height:370px;display:grid;place-items:center}
 .art:before{
- content:"";position:absolute;width:280px;height:280px;border-radius:50%;
- background:var(--grad);filter:blur(95px);opacity:.28
+  content:"";position:absolute;width:280px;height:280px;border-radius:50%;
+  background:var(--grad);filter:blur(95px);opacity:.28
 }
 .art:after{
- content:"";position:absolute;width:310px;height:310px;
- border:1px solid #ffffff20;border-radius:50%;
- animation:spin 28s linear infinite
+  content:"";position:absolute;width:310px;height:310px;
+  border:1px solid #ffffff20;border-radius:50%;
+  animation:spin 28s linear infinite
 }
 .logo{width:min(300px,80%);position:relative;z-index:2;filter:drop-shadow(0 0 30px #985cff55);animation:float 5s ease-in-out infinite}
 .orbit{position:absolute;z-index:3;border:1px solid #ffffff25;background:#11101dcc;border-radius:9px;padding:9px 13px;font-size:10px}
@@ -145,6 +145,7 @@ header{
 .toggle:after{content:"＋";margin-right:6px}
 .service[open] .toggle:after{content:"−"}
 .detail{border-top:1px solid var(--line);padding-top:13px;margin-top:13px;color:#d6d1e4;font-size:11px;line-height:2.35}
+.detail a{display:inline-block;margin-top:10px;color:var(--blue)}
 
 .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:center}
 .about-art{min-height:320px;border:1px solid var(--line);border-radius:15px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(145deg,#191329,#0d0d16)}
@@ -165,9 +166,11 @@ header{
 .price-panel h3{font-size:24px}
 .price-panel>p{font-size:12px;color:var(--muted)}
 .price-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:right;max-width:650px;margin:25px auto}
-.price-row{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--line);background:#08081155;border-radius:8px;padding:11px 13px;font-size:11px}
+.price-row{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);background:#08081155;border-radius:8px;padding:11px 13px;font-size:11px}
 .price-row span:before{content:"✦";color:var(--pink);margin-left:8px}
 .price-row b{color:#cbb4ff;font-size:10px;white-space:nowrap}
+.price-note{font-size:10px!important;margin:12px 0 18px}
+.price-action{display:inline-flex;background:var(--grad);padding:11px 23px;border-radius:8px;font-size:12px;font-weight:800}
 
 .faq{max-width:780px;margin:auto}
 .faq details{border:1px solid var(--line);border-radius:9px;margin-bottom:9px;background:#ffffff04;overflow:hidden}
@@ -181,8 +184,10 @@ header{
 .contact h2{font-size:clamp(24px,4vw,38px);margin:8px 0}
 .contact p{font-size:12px;color:var(--muted)}
 .contact-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
-.contact-links a{border:1px solid var(--line);border-radius:8px;padding:10px 15px;font-size:11px}
+.contact-links a{border:1px solid var(--line);border-radius:8px;padding:10px 15px;font-size:11px;transition:.2s}
 .contact-links a:hover{border-color:var(--purple);background:#985cff18}
+.contact-links strong{display:block;color:#d9c4ff;margin-top:4px}
+.contact .btn{margin-top:22px}
 
 footer{border-top:1px solid var(--line);padding:23px 0;color:var(--muted);font-size:10px}
 .footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
@@ -192,60 +197,60 @@ footer strong{color:var(--pink)}
 .top.show{opacity:1;pointer-events:auto}
 
 @media(max-width:900px){
- .links{gap:10px}
- .links a{font-size:10px}
- .work-grid,.services{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .links{gap:10px}
+  .links a{font-size:10px}
+  .work-grid,.services{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:680px){
- .container{width:calc(100% - 30px)}
- .section{padding:68px 0}
- .nav{height:66px}
- .brand{font-size:19px}
- .brand img{width:36px;height:36px}
- .links,.nav-cta{display:none}
- .mobile{display:block}
- .hero{padding:38px 0 50px;min-height:auto}
- .hero-grid{grid-template-columns:1fr;gap:15px;text-align:center}
- .art{min-height:230px;order:-1}
- .logo{width:175px}
- .art:before{width:180px;height:180px}
- .art:after{width:220px;height:220px}
- .one{top:10px;right:1%}
- .two{bottom:10px;left:1%}
- .hero h1{font-size:clamp(35px,9vw,50px);letter-spacing:-1px}
- .subtitle{font-size:15px}
- .desc{font-size:12px;margin:14px auto 0}
- .actions,.stats{justify-content:center}
- .stats{gap:19px;margin-top:25px}
- .section-head{margin-bottom:28px}
- .section-head p{font-size:11px}
- .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .info{padding:9px}
- .info h3{font-size:11px}
- .info p{font-size:9px}
- .services{grid-template-columns:1fr;gap:10px}
- .service{padding:19px}
- .about{grid-template-columns:1fr;gap:22px}
- .about-art{min-height:220px}
- .about-art img{width:140px}
- .about-copy h2{font-size:25px}
- .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
- .step{padding:15px 10px}
- .price-panel{padding:26px 13px}
- .price-panel h3{font-size:21px}
- .price-list{gap:8px}
- .price-row{padding:9px;font-size:10px}
- .contact{padding:32px 14px}
- .contact-links a{font-size:10px;padding:9px 11px}
- .footer{justify-content:center;text-align:center}
+  .container{width:calc(100% - 30px)}
+  .section{padding:68px 0}
+  .nav{height:66px}
+  .brand{font-size:19px}
+  .brand img{width:36px;height:36px}
+  .links,.nav-cta{display:none}
+  .mobile{display:block}
+  .hero{padding:38px 0 50px;min-height:auto}
+  .hero-grid{grid-template-columns:1fr;gap:15px;text-align:center}
+  .art{min-height:230px;order:-1}
+  .logo{width:175px}
+  .art:before{width:180px;height:180px}
+  .art:after{width:220px;height:220px}
+  .one{top:10px;right:1%}
+  .two{bottom:10px;left:1%}
+  .hero h1{font-size:clamp(35px,9vw,50px);letter-spacing:-1px}
+  .subtitle{font-size:15px}
+  .desc{font-size:12px;margin:14px auto 0}
+  .actions,.stats{justify-content:center}
+  .stats{gap:19px;margin-top:25px}
+  .section-head{margin-bottom:28px}
+  .section-head p{font-size:11px}
+  .work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .info{padding:9px}
+  .info h3{font-size:11px}
+  .info p{font-size:9px}
+  .services{grid-template-columns:1fr;gap:10px}
+  .service{padding:19px}
+  .about{grid-template-columns:1fr;gap:22px}
+  .about-art{min-height:220px}
+  .about-art img{width:140px}
+  .about-copy h2{font-size:25px}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .step{padding:15px 10px}
+  .price-panel{padding:26px 13px}
+  .price-panel h3{font-size:21px}
+  .price-list{gap:8px}
+  .price-row{padding:9px;font-size:10px}
+  .contact{padding:32px 14px}
+  .contact-links a{font-size:10px;padding:9px 11px}
+  .footer{justify-content:center;text-align:center}
 }
 @media(max-width:370px){
- .work-grid,.price-list{grid-template-columns:1fr}
- .actions{flex-direction:column}
- .actions a{width:100%}
+  .work-grid,.price-list{grid-template-columns:1fr}
+  .actions{flex-direction:column}
+  .actions a{width:100%}
 }
 @media(prefers-reduced-motion:reduce){
- *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
 }
 </style>
 </head>
@@ -253,460 +258,430 @@ footer strong{color:var(--pink)}
 <body>
 
 <header>
- <div class="container nav">
-  <a class="brand" href="#home">
-   <img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="لوگوی KY.frame">
-   <span>KY.<span class="gradient">frame</span></span>
-  </a>
+  <div class="container nav">
+    <a class="brand" href="#home">
+      <img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="لوگوی KY.frame">
+      <span>KY.<span class="gradient">frame</span></span>
+    </a>
 
-  <ul class="links">
-   <li><a href="#home">خانه</a></li>
-   <li><a href="#portfolio">نمونه‌کارها</a></li>
-   <li><a href="#services">خدمات</a></li>
-   <li><a href="#about">درباره من</a></li>
-   <li><a href="#pricing">تعرفه‌ها</a></li>
-   <li><a href="#contact">ارتباط</a></li>
-  </ul>
+    <ul class="links">
+      <li><a href="#home">خانه</a></li>
+      <li><a href="#portfolio">نمونه‌کارها</a></li>
+      <li><a href="#services">خدمات</a></li>
+      <li><a href="#about">درباره من</a></li>
+      <li><a href="#pricing">تعرفه‌ها</a></li>
+      <li><a href="#contact">ارتباط</a></li>
+    </ul>
 
-  <a class="btn primary nav-cta" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">شروع همکاری ↗</a>
+    <a class="btn primary nav-cta" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">شروع همکاری ↗</a>
 
-  <details class="mobile">
-   <summary aria-label="باز کردن منو">☰</summary>
-   <nav>
-    <a href="#home">خانه</a>
-    <a href="#portfolio">نمونه‌کارها</a>
-    <a href="#services">خدمات</a>
-    <a href="#about">درباره من</a>
-    <a href="#pricing">تعرفه‌ها</a>
-    <a href="#steps">مراحل سفارش</a>
-    <a href="#faq">سؤالات متداول</a>
-    <a href="#contact">ارتباط</a>
-    <a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">ربات ثبت سفارش ↗</a>
-   </nav>
-  </details>
- </div>
+    <details class="mobile">
+      <summary aria-label="باز کردن منو">☰</summary>
+      <nav>
+        <a href="#home">خانه</a>
+        <a href="#portfolio">نمونه‌کارها</a>
+        <a href="#services">خدمات</a>
+        <a href="#about">درباره من</a>
+        <a href="#pricing">تعرفه‌ها</a>
+        <a href="#steps">مراحل سفارش</a>
+        <a href="#faq">سؤالات متداول</a>
+        <a href="#contact">ارتباط</a>
+        <a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">ربات ثبت سفارش ↗</a>
+      </nav>
+    </details>
+  </div>
 </header>
 
 <main>
 
 <section class="hero" id="home">
- <div class="container hero-grid">
-  <div>
-   <div class="tag"><i class="dot"></i> INDEPENDENT VIDEO EDITOR · KY.FRAME</div>
-   <h1>تصویر را ببین.<br><span class="gradient">متفاوت روایت کن.</span></h1>
-   <div class="subtitle">تدوین ویدئو، با نگاهی متفاوت</div>
-   <p class="desc">
-    به دنیای KY.frame خوش آمدی؛ جایی که هر کات، هر حرکت و هر فریم با هدف خلق یک تجربه بصری متفاوت کنار هم قرار می‌گیرند. اینجا ویدئو فقط کنار هم قرار گرفتن تصاویر نیست؛ هر پروژه فرصتی برای روایت یک داستان تازه است.
-   </p>
-   <div class="actions">
-    <a class="btn primary" href="#portfolio">مشاهده نمونه‌کارها ↗</a>
-    <a class="btn secondary" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">درخواست همکاری</a>
-   </div>
-   <div class="stats">
-    <div><strong>02+</strong><span>سال تجربه تدوین</span></div>
-    <div><strong>06</strong><span>حوزه خدمات</span></div>
-    <div><strong>∞</strong><span>ایده برای خلق تفاوت</span></div>
-   </div>
-  </div>
+  <div class="container hero-grid">
+    <div>
+      <div class="tag"><i class="dot"></i> INDEPENDENT VIDEO EDITOR · KY.FRAME</div>
+      <h1>تصویر را ببین.<br><span class="gradient">متفاوت روایت کن.</span></h1>
+      <div class="subtitle">تدوین ویدئو، با نگاهی متفاوت</div>
+      <p class="desc">
+        به دنیای KY.frame خوش آمدی؛ جایی که هر کات، هر حرکت و هر فریم با هدف خلق یک تجربه بصری متفاوت کنار هم قرار می‌گیرند. اینجا ویدئو فقط کنار هم قرار گرفتن تصاویر نیست؛ هر پروژه فرصتی برای روایت یک داستان تازه است.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#portfolio">مشاهده نمونه‌کارها ↗</a>
+        <a class="btn secondary" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">درخواست همکاری</a>
+      </div>
+      <div class="stats">
+        <div><strong>02+</strong><span>سال تجربه تدوین</span></div>
+        <div><strong>06</strong><span>حوزه خدمات</span></div>
+        <div><strong>∞</strong><span>ایده برای خلق تفاوت</span></div>
+      </div>
+    </div>
 
-  <div class="art">
-   <div class="orbit one">CREATIVE VISUALS ✦</div>
-   <div class="orbit two">KY.FRAME / CREATIVE STUDIO</div>
-   <img class="logo" src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame">
+    <div class="art">
+      <div class="orbit one">CREATIVE VISUALS ✦</div>
+      <div class="orbit two">KY.FRAME / CREATIVE STUDIO</div>
+      <img class="logo" src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame">
+    </div>
   </div>
- </div>
 </section>
 
 <div class="marquee">
- <div class="track">
-  <span>VIDEO EDITING <b>✦</b></span>
-  <span>CREATIVE DIRECTION <b>✦</b></span>
-  <span>GAMING EDITS <b>✦</b></span>
-  <span>REELS <b>✦</b></span>
-  <span>COMMERCIAL FILMS <b>✦</b></span>
-  <span>KY.FRAME <b>✦</b></span>
-  <span>VIDEO EDITING <b>✦</b></span>
-  <span>CREATIVE DIRECTION <b>✦</b></span>
-  <span>GAMING EDITS <b>✦</b></span>
-  <span>REELS <b>✦</b></span>
-  <span>COMMERCIAL FILMS <b>✦</b></span>
-  <span>KY.FRAME <b>✦</b></span>
- </div>
+  <div class="track">
+    <span>VIDEO EDITING <b>✦</b></span>
+    <span>CREATIVE DIRECTION <b>✦</b></span>
+    <span>GAMING EDITS <b>✦</b></span>
+    <span>REELS <b>✦</b></span>
+    <span>COMMERCIAL FILMS <b>✦</b></span>
+    <span>KY.FRAME <b>✦</b></span>
+    <span>VIDEO EDITING <b>✦</b></span>
+    <span>CREATIVE DIRECTION <b>✦</b></span>
+    <span>GAMING EDITS <b>✦</b></span>
+    <span>REELS <b>✦</b></span>
+    <span>COMMERCIAL FILMS <b>✦</b></span>
+    <span>KY.FRAME <b>✦</b></span>
+  </div>
 </div>
 
-<!-- PORTFOLIO -->
 <section class="section" id="portfolio">
- <div class="container">
-  <div class="section-head">
-   <div class="eyebrow">SELECTED WORKS / 2026</div>
-   <h2>پروژه‌هایی که <span class="gradient">حرف می‌زنند.</span></h2>
-   <p>نگاهی به نمونه‌کارهای تدوین KY.frame</p>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">SELECTED WORKS / 2026</div>
+      <h2>پروژه‌هایی که <span class="gradient">حرف می‌زنند.</span></h2>
+      <p>نگاهی به نمونه‌کارهای تدوین KY.frame</p>
+    </div>
+
+    <div class="toolbar">
+      <button class="filter active" data-filter="all" type="button">همه پروژه‌ها</button>
+      <button class="filter" data-filter="video" type="button">تدوین ویدئو</button>
+    </div>
+
+    <div class="work-grid">
+      <article class="work" data-category="video">
+        <video controls playsinline preload="metadata">
+          <source src="videos/VID_20261218_015445_294.mp4" type="video/mp4">
+        </video>
+        <div class="info"><div class="number">PROJECT / 01</div><h3>نمونه تدوین شماره یک</h3><p>Video Editing · KY.frame</p></div>
+      </article>
+
+      <article class="work" data-category="video">
+        <video controls playsinline preload="metadata">
+          <source src="videos/VID_20261217_225741_418.mp4" type="video/mp4">
+        </video>
+        <div class="info"><div class="number">PROJECT / 02</div><h3>نمونه تدوین شماره دو</h3><p>Video Editing · KY.frame</p></div>
+      </article>
+
+      <article class="work" data-category="video">
+        <video controls playsinline preload="metadata">
+          <source src="videos/VID_20261218_015317_511.mp4" type="video/mp4">
+        </video>
+        <div class="info"><div class="number">PROJECT / 03</div><h3>نمونه تدوین شماره سه</h3><p>Video Editing · KY.frame</p></div>
+      </article>
+
+      <article class="work" data-category="video">
+        <video controls playsinline preload="metadata">
+          <source src="videos/VID_20261218_181827_686.mp4" type="video/mp4">
+        </video>
+        <div class="info"><div class="number">PROJECT / 04</div><h3>نمونه تدوین شماره چهار</h3><p>Video Editing · KY.frame</p></div>
+      </article>
+
+      <article class="work" data-category="video">
+        <video controls playsinline preload="metadata">
+          <source src="videos/VID_20261218_181839_870.mp4" type="video/mp4">
+        </video>
+        <div class="info"><div class="number">PROJECT / 05</div><h3>نمونه تدوین شماره پنج</h3><p>Video Editing · KY.frame</p></div>
+      </article>
+    </div>
   </div>
-
-  <div class="toolbar">
-   <button class="filter active" data-filter="all" type="button">همه پروژه‌ها</button>
-   <button class="filter" data-filter="video" type="button">تدوین ویدئو</button>
-  </div>
-
-  <div class="work-grid">
-
-   <article class="work" data-category="video">
-    <video controls playsinline preload="metadata">
-     <source src="videos/VID_20261218_015445_294.mp4" type="video/mp4">
-    </video>
-    <div class="info"><div class="number">PROJECT / 01</div><h3>نمونه تدوین شماره یک</h3><p>Video Editing · KY.frame</p></div>
-   </article>
-
-   <article class="work" data-category="video">
-    <video controls playsinline preload="metadata">
-     <source src="videos/VID_20261217_225741_418.mp4" type="video/mp4">
-    </video>
-    <div class="info"><div class="number">PROJECT / 02</div><h3>نمونه تدوین شماره دو</h3><p>Video Editing · KY.frame</p></div>
-   </article>
-
-   <article class="work" data-category="video">
-    <video controls playsinline preload="metadata">
-     <source src="videos/VID_20261218_015317_511.mp4" type="video/mp4">
-    </video>
-    <div class="info"><div class="number">PROJECT / 03</div><h3>نمونه تدوین شماره سه</h3><p>Video Editing · KY.frame</p></div>
-   </article>
-
-   <article class="work" data-category="video">
-    <video controls playsinline preload="metadata">
-     <source src="videos/VID_20261218_181827_686.mp4" type="video/mp4">
-    </video>
-    <div class="info"><div class="number">PROJECT / 04</div><h3>نمونه تدوین شماره چهار</h3><p>Video Editing · KY.frame</p></div>
-   </article>
-
-   <article class="work" data-category="video">
-    <video controls playsinline preload="metadata">
-     <source src="videos/VID_20261218_181839_870.mp4" type="video/mp4">
-    </video>
-    <div class="info"><div class="number">PROJECT / 05</div><h3>نمونه تدوین شماره پنج</h3><p>Video Editing · KY.frame</p></div>
-   </article>
-
-  </div>
- </div>
 </section>
 
-<!-- SERVICES -->
 <section class="section" id="services">
- <div class="container">
-  <div class="section-head">
-   <div class="eyebrow">WHAT I DO</div>
-   <h2>خدمات <span class="gradient">KY.frame</span></h2>
-   <p>هر پروژه، با سبک و هویت بصری مخصوص خودش</p>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">WHAT I DO</div>
+      <h2>خدمات <span class="gradient">KY.frame</span></h2>
+      <p>هر پروژه، با سبک و هویت بصری مخصوص خودش</p>
+    </div>
+
+    <div class="services">
+      <details class="service">
+        <summary>
+          <div class="service-icon">✂️</div>
+          <h3>ادیت ساده و روزمره</h3>
+          <p class="intro">تدوین تمیز و منظم برای ویدئوهایی که به اجرای روان نیاز دارند.</p>
+          <span class="toggle">مشاهده توضیحات</span>
+        </summary>
+        <div class="detail">برش و چیدمان اصولی تصاویر، تنظیم ریتم، اصلاح رنگ پایه، هماهنگی صدا و موسیقی و خروجی مناسب شبکه‌های اجتماعی.<br><a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">استعلام هزینه و سفارش ↗</a></div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <div class="service-icon">🎮</div>
+          <h3>ادیت گیمینگ</h3>
+          <p class="intro">تبدیل لحظات بازی به ویدئوهایی پرانرژی و جذاب.</p>
+          <span class="toggle">مشاهده توضیحات</span>
+        </summary>
+        <div class="detail">انتخاب لحظات مهم، کات‌های سریع، افکت‌های تصویری و صوتی، سینک با موسیقی و ریتم متناسب با فضای بازی.<br><a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">استعلام هزینه و سفارش ↗</a></div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <div class="service-icon">📱</div>
+          <h3>ادیت حرفه‌ای ریلز</h3>
+          <p class="intro">ساخت ریلزهای چشم‌گیر برای معرفی محصول، برند یا محتوای شخصی.</p>
+          <span class="toggle">مشاهده توضیحات</span>
+        </summary>
+        <div class="detail">شروع قدرتمند، تدوین ریتمیک، زیرنویس و تایپوگرافی، اصلاح رنگ، افکت‌های هدفمند و خروجی عمودی مناسب اینستاگرام.<br><a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">استعلام هزینه و سفارش ↗</a></div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <div class="service-icon">🏭</div>
+          <h3>صنعتی و تبلیغاتی</h3>
+          <p class="intro">نمایش حرفه‌ای کسب‌وکار، خدمات و محصولات با روایت تصویری.</p>
+          <span class="toggle">مشاهده توضیحات</span>
+        </summary>
+        <div class="detail">تدوین ویدئوهای معرفی مجموعه و محصول، انتخاب نماها، فضاسازی موسیقایی، اصلاح رنگ و روایت منسجم برای برند.<br><a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">استعلام هزینه و سفارش ↗</a></div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <div class="service-icon">✨</div>
+          <h3>استوری موشن</h3>
+          <p class="intro">استوری‌های متحرک و گرافیکی برای اطلاع‌رسانی و تبلیغات.</p>
+          <span class="toggle">مشاهده توضیحات</span>
+        </summary>
+        <div class="detail">حرکت‌دهی متن و عناصر گرافیکی، ترنزیشن، زمان‌بندی دقیق و خروجی مناسب استوری.<br><a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">استعلام هزینه و سفارش ↗</a></div>
+      </details>
+
+      <details class="service">
+        <summary>
+          <div class="service-icon">🏎️</div>
+          <h3>ادیت ماشینی</h3>
+          <p class="intro">تدوین سینمایی با تمرکز بر خودرو و حرکت.</p>
+          <span class="toggle">مشاهده توضیحات</span>
+        </summary>
+        <div class="detail">هماهنگی کات با موسیقی، اسلوموشن، افکت‌های حرکتی، اصلاح رنگ سینمایی و برجسته‌کردن جزئیات خودرو.<br><a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">استعلام هزینه و سفارش ↗</a></div>
+      </details>
+    </div>
   </div>
-
-  <div class="services">
-
-   <details class="service">
-    <summary>
-     <div class="service-icon">✂️</div>
-     <h3>ادیت ساده و روزمره</h3>
-     <p class="intro">تدوین تمیز و منظم برای ویدئوهایی که به اجرای روان نیاز دارند.</p>
-     <span class="toggle">مشاهده توضیحات</span>
-    </summary>
-    <div class="detail">برش و چیدمان اصولی تصاویر، تنظیم ریتم، اصلاح رنگ پایه، هماهنگی صدا و موسیقی و خروجی مناسب شبکه‌های اجتماعی.</div>
-   </details>
-
-   <details class="service">
-    <summary>
-     <div class="service-icon">🎮</div>
-     <h3>ادیت گیمینگ</h3>
-     <p class="intro">تبدیل لحظات بازی به ویدئوهایی پرانرژی و جذاب.</p>
-     <span class="toggle">مشاهده توضیحات</span>
-    </summary>
-    <div class="detail">انتخاب لحظات مهم، کات‌های سریع، افکت‌های تصویری و صوتی، سینک با موسیقی و ریتم متناسب با فضای بازی.</div>
-   </details>
-
-   <details class="service">
-    <summary>
-     <div class="service-icon">📱</div>
-     <h3>ادیت حرفه‌ای ریلز</h3>
-     <p class="intro">ساخت ریلزهای چشم‌گیر برای معرفی محصول، برند یا محتوای شخصی.</p>
-     <span class="toggle">مشاهده توضیحات</span>
-    </summary>
-    <div class="detail">شروع قدرتمند، تدوین ریتمیک، زیرنویس و تایپوگرافی، اصلاح رنگ، افکت‌های هدفمند و خروجی عمودی مناسب اینستاگرام.</div>
-   </details>
-
-   <details class="service">
-    <summary>
-     <div class="service-icon">🏭</div>
-     <h3>صنعتی و تبلیغاتی</h3>
-     <p class="intro">نمایش حرفه‌ای کسب‌وکار، خدمات و محصولات با روایت تصویری.</p>
-     <span class="toggle">مشاهده توضیحات</span>
-    </summary>
-    <div class="detail">تدوین ویدئوهای معرفی مجموعه و محصول، انتخاب نماها، فضاسازی موسیقایی، اصلاح رنگ و روایت منسجم برای برند.</div>
-   </details>
-
-   <details class="service">
-    <summary>
-     <div class="service-icon">✨</div>
-     <h3>استوری موشن</h3>
-     <p class="intro">استوری‌های متحرک و گرافیکی برای اطلاع‌رسانی و تبلیغات.</p>
-     <span class="toggle">مشاهده توضیحات</span>
-    </summary>
-    <div class="detail">حرکت‌دهی متن و عناصر گرافیکی، ترنزیشن، زمان‌بندی دقیق و خروجی مناسب استوری.</div>
-   </details>
-
-   <details class="service">
-    <summary>
-     <div class="service-icon">🏎️</div>
-     <h3>ادیت ماشینی</h3>
-     <p class="intro">تدوین سینمایی با تمرکز بر خودرو و حرکت.</p>
-<span class="toggle">مشاهده توضیحات</span>
-</summary>
-<div class="detail">
-هماهنگی کات با موسیقی، اسلوموشن، افکت‌های حرکتی، اصلاح رنگ سینمایی و برجسته‌کردن جزئیات خودرو.
-</div>
-</details>
-
-</div>
-</div>
 </section>
 
-<!-- ABOUT -->
 <section class="section" id="about">
-<div class="container about">
-<div class="about-art">
-<img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame">
-</div>
-
-<div class="about-copy">
-<div class="eyebrow">ABOUT KY.FRAME</div>
-<h2>پشت هر فریم، <span class="gradient">یک نگاه متفاوت</span></h2>
-
-<p>
-من یوسف عدالتی هستم و در KY.frame روی تدوین ویدئو و ساخت تجربه‌های بصری متفاوت تمرکز دارم.
-از ریلز و محتوای شبکه‌های اجتماعی تا پروژه‌های گیمینگ، تبلیغاتی و صنعتی؛ هدفم این است که هر ویدئو متناسب با موضوع خودش روایت شود.
-</p>
-
-<p>
-برای من تدوین فقط کنار هم قرار دادن تصاویر نیست؛ بلکه ترکیبی از خلاقیت، دقت، موسیقی، رنگ و زمان‌بندی است که می‌تواند یک محتوای معمولی را به اثری متفاوت تبدیل کند.
-</p>
-
-<div class="pills">
-<span>Video Editing</span>
-<span>Creative Editing</span>
-<span>Color Grading</span>
-<span>Motion Design</span>
-<span>Reels</span>
-</div>
-
-<div class="actions">
-<a class="btn primary" href="https://t.me/Kyframe_bot" target="_blank">شروع همکاری ↗</a>
-</div>
-</div>
-</div>
+  <div class="container about">
+    <div class="about-art">
+      <img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame">
+    </div>
+    <div class="about-copy">
+      <div class="eyebrow">ABOUT KY.FRAME</div>
+      <h2>پشت هر فریم، <span class="gradient">یک نگاه متفاوت</span></h2>
+      <p>من یوسف عدالتی هستم؛ تدوینگر و سازنده محتوای ویدئویی در KY.frame. تمرکزم روی خلق ویدئوهایی است که علاوه بر زیبایی بصری، هدف و داستان مشخصی داشته باشند.</p>
+      <p>از تدوین ریلز و ویدئوهای گیمینگ تا پروژه‌های تبلیغاتی، صنعتی و خودرویی؛ هر پروژه را با توجه به هویت، مخاطب و سبک موردنظر آن تدوین می‌کنم.</p>
+      <p>هدف من فقط ساخت یک ویدئو نیست؛ خلق تجربه‌ای است که در ذهن مخاطب باقی بماند.</p>
+      <div class="pills">
+        <span>Video Editing</span>
+        <span>Creative Vision</span>
+        <span>Reels & Gaming</span>
+        <span>KY.frame</span>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- STEPS -->
 <section class="section" id="steps">
-<div class="container">
-<div class="section-head">
-<div class="eyebrow">HOW IT WORKS</div>
-<h2>مراحل <span class="gradient">ثبت سفارش</span></h2>
-<p>از اولین پیام تا تحویل پروژه، همراهت هستم.</p>
-</div>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">HOW IT WORKS</div>
+      <h2>مراحل <span class="gradient">ثبت سفارش</span></h2>
+      <p>از اولین پیام تا تحویل پروژه، همراهت هستم.</p>
+    </div>
 
-<div class="steps">
-<div class="step">
-<strong>01</strong>
-<h3>ثبت درخواست</h3>
-<p>از طریق ربات تلگرام درخواستت را ثبت می‌کنی و نوع پروژه را مشخص می‌کنی.</p>
-</div>
-
-<div class="step">
-<strong>02</strong>
-<h3>بررسی پروژه</h3>
-<p>جزئیات، فایل‌ها، سبک موردنظر و زمان تحویل بررسی می‌شوند.</p>
-</div>
-
-<div class="step">
-<strong>03</strong>
-<h3>تدوین و اجرا</h3>
-<p>پروژه با توجه به نیاز و سلیقه‌ات تدوین و آماده می‌شود.</p>
-</div>
-
-<div class="step">
-<strong>04</strong>
-<h3>تحویل نهایی</h3>
-<p>پس از بررسی نهایی، خروجی آماده و برایت ارسال می‌شود.</p>
-</div>
-</div>
-</div>
+    <div class="steps">
+      <div class="step">
+        <strong>01</strong>
+        <h3>ثبت درخواست</h3>
+        <p>از طریق ربات تلگرام نوع پروژه و نیازت رو ارسال می‌کنی.</p>
+      </div>
+      <div class="step">
+        <strong>02</strong>
+        <h3>بررسی و توافق</h3>
+        <p>جزئیات پروژه بررسی می‌شه و هزینه و زمان تحویل مشخص می‌شه.</p>
+      </div>
+      <div class="step">
+        <strong>03</strong>
+        <h3>شروع تدوین</h3>
+        <p>بعد از توافق، تدوین و اجرای ایده با دقت شروع می‌شه.</p>
+      </div>
+      <div class="step">
+        <strong>04</strong>
+        <h3>تحویل پروژه</h3>
+        <p>خروجی نهایی پس از بررسی و هماهنگی بهت تحویل داده می‌شه.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- PRICING -->
 <section class="section" id="pricing">
-<div class="container">
-<div class="section-head">
-<div class="eyebrow">PRICING & SERVICES</div>
-<h2>تعرفه‌های <span class="gradient">تدوین</span></h2>
-<p>هزینه نهایی با توجه به جزئیات و سختی پروژه مشخص می‌شود.</p>
-</div>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">PRICING / KY.FRAME</div>
+      <h2>تعرفه <span class="gradient">خدمات</span></h2>
+      <p>برای هر پروژه، قیمت متناسب با جزئیات و سطح تدوین تعیین می‌شود.</p>
+    </div>
 
-<div class="price-panel">
-<h3>هر پروژه، قیمت مخصوص خودش</h3>
-<p>برای دریافت قیمت دقیق، نوع سفارش و توضیحات پروژه را ارسال کن.</p>
+    <div class="price-panel">
+      <h3>انتخاب سرویس موردنظر</h3>
+      <p>خدمت موردنظرت رو انتخاب کن و برای دریافت قیمت دقیق به ربات سفارش مراجعه کن.</p>
 
-<div class="price-list">
-<div class="price-row">
-<span>ادیت ساده</span>
-<b>استعلام هزینه</b>
-</div>
-<div class="price-row">
-<span>ادیت گیمینگ</span>
-<b>استعلام هزینه</b>
-</div>
-<div class="price-row">
-<span>ادیت حرفه‌ای ریلز</span>
-<b>استعلام هزینه</b>
-</div>
-<div class="price-row">
-<span>صنعتی و تبلیغاتی</span>
-<b>استعلام هزینه</b>
-</div>
-<div class="price-row">
-<span>استوری موشن</span>
-<b>استعلام هزینه</b>
-</div>
-<div class="price-row">
-<span>ادیت ماشینی</span>
-<b>استعلام هزینه</b>
-</div>
-</div>
+      <div class="price-list">
+        <div class="price-row"><span>ادیت ساده و روزمره</span><b>استعلام قیمت</b></div>
+        <div class="price-row"><span>ادیت گیمینگ</span><b>استعلام قیمت</b></div>
+        <div class="price-row"><span>ادیت حرفه‌ای ریلز</span><b>استعلام قیمت</b></div>
+        <div class="price-row"><span>صنعتی و تبلیغاتی</span><b>استعلام قیمت</b></div>
+        <div class="price-row"><span>استوری موشن</span><b>استعلام قیمت</b></div>
+        <div class="price-row"><span>ادیت ماشینی</span><b>استعلام قیمت</b></div>
+      </div>
 
-<a class="btn primary" href="https://t.me/Kyframe_bot" target="_blank">
-استعلام هزینه در ربات ↗
-</a>
-</div>
-</div>
+      <p class="price-note">هزینه نهایی با توجه به مدت ویدئو، پیچیدگی تدوین، افکت‌ها و جزئیات سفارش مشخص می‌شود.</p>
+      <a class="price-action" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">استعلام هزینه از ربات ↗</a>
+    </div>
+  </div>
 </section>
 
-<!-- FAQ -->
 <section class="section" id="faq">
-<div class="container">
-<div class="section-head">
-<div class="eyebrow">FAQ</div>
-<h2>سؤالات <span class="gradient">متداول</span></h2>
-<p>پاسخ چند سؤال درباره سفارش تدوین</p>
-</div>
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>سؤالات <span class="gradient">متداول</span></h2>
+      <p>پاسخ چند سؤال قبل از ثبت سفارش</p>
+    </div>
 
-<div class="faq">
-<details>
-<summary>چطور می‌توانم سفارش ثبت کنم؟</summary>
-<div class="answer">
-از طریق دکمه ثبت سفارش وارد ربات تلگرام KY.frame شو و اطلاعات پروژه‌ات را ارسال کن.
-</div>
-</details>
-
-<details>
-<summary>برای تدوین باید فایل‌های ویدئویی را ارسال کنم؟</summary>
-<div class="answer">
-بله. بعد از هماهنگی، می‌توانی فایل‌های خام، موسیقی و نمونه سبک موردنظرت را ارسال کنی.
-</div>
-</details>
-
-<details>
-<summary>هزینه تدوین چطور محاسبه می‌شود؟</summary>
-<div class="answer">
-هزینه به نوع تدوین، مدت ویدئو، حجم کار، افکت‌ها و جزئیات موردنیاز بستگی دارد.
-</div>
-</details>
-
-<details>
-<summary>امکان اصلاح پروژه بعد از تحویل وجود دارد؟</summary>
-<div class="answer">
-بله، جزئیات اصلاحات قبل از شروع پروژه هماهنگ می‌شود.
-</div>
-</details>
-
-<details>
-<summary>چه نوع پروژه‌هایی قبول می‌کنید؟</summary>
-<div class="answer">
-پروژه‌های ریلز، گیمینگ، تبلیغاتی، صنعتی، ماشینی، استوری موشن و تدوین اختصاصی.
-</div>
-</details>
-</div>
-</div>
+    <div class="faq">
+      <details>
+        <summary>چطور می‌تونم سفارش ثبت کنم؟</summary>
+        <div class="answer">از طریق دکمه ثبت سفارش وارد ربات تلگرام شو و درخواستت رو ارسال کن.</div>
+      </details>
+      <details>
+        <summary>هزینه تدوین چطور مشخص می‌شه؟</summary>
+        <div class="answer">قیمت با توجه به سبک تدوین، مدت ویدئو، حجم کار و جزئیات پروژه مشخص می‌شه.</div>
+      </details>
+      <details>
+        <summary>آیا امکان تدوین انواع ویدئو وجود داره؟</summary>
+        <div class="answer">بله؛ از ریلز و محتوای شبکه‌های اجتماعی تا ویدئوهای گیمینگ، تبلیغاتی، صنعتی و خودرویی.</div>
+      </details>
+      <details>
+        <summary>چطور فایل‌های اولیه رو ارسال کنم؟</summary>
+        <div class="answer">بعد از هماهنگی سفارش، روش ارسال فایل‌ها از طریق تلگرام بهت اعلام می‌شه.</div>
+      </details>
+      <details>
+        <summary>زمان تحویل پروژه چقدره؟</summary>
+        <div class="answer">زمان تحویل به حجم و پیچیدگی پروژه بستگی داره و پیش از شروع کار هماهنگ می‌شه.</div>
+      </details>
+    </div>
+  </div>
 </section>
 
-<!-- CONTACT -->
 <section class="section" id="contact">
-<div class="container">
-<div class="contact">
-<div class="eyebrow">LET'S WORK TOGETHER</div>
-<h2>پروژه بعدی تو، <span class="gradient">از اینجا شروع می‌شود.</span></h2>
-<p>برای همکاری، ثبت سفارش یا دریافت تعرفه با من در ارتباط باش.</p>
+  <div class="container">
+    <div class="contact">
+      <div class="eyebrow">LET'S WORK TOGETHER</div>
+      <h2>آماده‌ای متفاوت <span class="gradient">دیده بشی؟</span></h2>
+      <p>برای ثبت سفارش، مشاوره یا شروع یک همکاری جدید از راه‌های زیر با من در ارتباط باش.</p>
 
-<div class="contact-links">
-<a href="https://t.me/Kyframe_bot" target="_blank">ربات ثبت سفارش ↗</a>
-<a href="https://t.me/KYEframe" target="_blank">کانال تلگرام</a>
-<a href="https://instagram.com/KY.frame" target="_blank">اینستاگرام</a>
-</div>
-</div>
-</div>
+      <div class="contact-links">
+        <a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">
+          <span>ربات ثبت سفارش</span>
+          <strong>@Kyframe_bot ↗</strong>
+        </a>
+        <a href="https://t.me/KYEframe" target="_blank" rel="noopener">
+          <span>کانال تلگرام</span>
+          <strong>@KYEframe ↗</strong>
+        </a>
+        <a href="https://instagram.com/KY.frame" target="_blank" rel="noopener">
+          <span>اینستاگرام</span>
+          <strong>@KY.frame ↗</strong>
+        </a>
+      </div>
+
+      <a class="btn primary" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">شروع همکاری با KY.frame ↗</a>
+    </div>
+  </div>
 </section>
 
 </main>
 
 <footer>
-<div class="container footer">
-<div>طراحی و تدوین با <strong>KY.frame</strong></div>
-<div>© 2026 KY.frame — تمام حقوق محفوظ است.</div>
-</div>
+  <div class="container footer">
+    <div>© 2026 <strong>KY.frame</strong> — تمامی حقوق محفوظ است.</div>
+    <div>Designed with creativity ✦ KY.frame</div>
+    <a href="#home">بازگشت به بالا ↑</a>
+  </div>
 </footer>
 
-<a class="bot" href="https://t.me/Kyframe_bot" target="_blank" aria-label="ربات سفارش">✉</a>
-
-<button class="top" id="backTop" type="button" aria-label="بازگشت به بالا">↑</button>
+<a class="bot" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener" aria-label="ربات ثبت سفارش">✦</a>
+<button class="top" id="topButton" type="button" aria-label="بازگشت به بالا">↑</button>
 
 <script>
-// فیلتر نمونه‌کارها
-const filterButtons = document.querySelectorAll(".filter");
-const workItems = document.querySelectorAll(".work");
+document.addEventListener("DOMContentLoaded", function(){
 
-filterButtons.forEach(button => {
-  button.addEventListener("click", () => {
-    filterButtons.forEach(item => item.classList.remove("active"));
-    button.classList.add("active");
+  // Portfolio filters
+  const filters = document.querySelectorAll(".filter");
+  const works = document.querySelectorAll(".work");
 
-    const filter = button.dataset.filter;
+  filters.forEach(function(button){
+    button.addEventListener("click", function(){
+      filters.forEach(function(item){
+        item.classList.remove("active");
+      });
 
-    workItems.forEach(work => {
-      work.style.display =
-        filter === "all" || work.dataset.category === filter
+      button.classList.add("active");
+      const selected = button.dataset.filter;
+
+      works.forEach(function(work){
+        work.style.display =
+          selected === "all" || work.dataset.category === selected
           ? ""
           : "none";
+      });
     });
   });
-});
 
-// بستن منوی موبایل پس از انتخاب لینک
-const mobileMenu = document.querySelector(".mobile");
+  // Mobile navigation
+  const mobileMenu = document.querySelector(".mobile");
 
-if (mobileMenu) {
-  mobileMenu.querySelectorAll("nav a").forEach(link => {
-    link.addEventListener("click", () => {
-      mobileMenu.removeAttribute("open");
+  if(mobileMenu){
+    mobileMenu.querySelectorAll("nav a").forEach(function(link){
+      link.addEventListener("click", function(){
+        mobileMenu.removeAttribute("open");
+      });
+    });
+  }
+
+  // Back to top
+  const topButton = document.getElementById("topButton");
+
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 400){
+      topButton.classList.add("show");
+    }else{
+      topButton.classList.remove("show");
+    }
+  });
+
+  topButton.addEventListener("click", function(){
+    window.scrollTo({
+      top:0,
+      behavior:"smooth"
     });
   });
-}
 
-// دکمه بازگشت به بالا
-const backTop = document.getElementById("backTop");
-
-window.addEventListener("scroll", () => {
-  backTop.classList.toggle("show", window.scrollY > 400);
-});
-
-backTop.addEventListener("click", () => {
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
+  // Pause other videos when one starts
+  document.querySelectorAll(".work video").forEach(function(video){
+    video.addEventListener("play", function(){
+      document.querySelectorAll(".work video").forEach(function(other){
+        if(other !== video){
+          other.pause();
+        }
+      });
+    });
   });
+
 });
 </script>
 
