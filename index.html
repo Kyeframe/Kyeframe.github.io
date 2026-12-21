@@ -1,62 +1,418 @@
+
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080811">
 <meta name="description" content="KY.frame؛ تدوین خلاقانه ویدئو، ریلز، گیمینگ و تبلیغاتی">
 <title>KY.frame | Creative Video Studio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
 <style>
 :root{--bg:#080811;--panel:#12121f;--muted:#a09eb4;--purple:#985cff;--pink:#ed56c5;--blue:#4abfff;--line:#ffffff1c;--grad:linear-gradient(110deg,#4abfff,#985cff 52%,#ed56c5)}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:85px}body{background:var(--bg);color:#f8f7ff;font-family:Vazirmatn,sans-serif;line-height:1.9;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 8% 10%,#713cff20,transparent 35%),radial-gradient(ellipse at 90% 55%,#ed56c510,transparent 36%)}a{color:inherit;text-decoration:none}button{font:inherit}img,video{max-width:100%;display:block}.container{width:min(1160px,calc(100% - 40px));margin:auto}.section{padding:90px 0}.gradient{background:var(--grad);background-clip:text;-webkit-background-clip:text;color:transparent}.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--blue)}.section-head{text-align:center;margin:0 auto 38px}.section-head h2{font-size:clamp(27px,4vw,43px);font-weight:900;margin-top:8px}.section-head p{font-size:13px;color:var(--muted);margin-top:8px}
-header{position:sticky;top:0;z-index:50;background:#080811ed;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:9px;font-size:22px;font-weight:900;white-space:nowrap}.brand img{width:42px;height:42px;object-fit:contain}.links{display:flex;gap:20px;list-style:none}.links a{font-size:12px;color:var(--muted)}.links a:hover{color:white}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:9px;padding:11px 19px;font-size:12px;font-weight:800;cursor:pointer;transition:.25s}.primary{background:var(--grad);color:white}.primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px #985cff45}.secondary{border:1px solid #ffffff30}.secondary:hover{border-color:var(--purple);background:#985cff18}.mobile{display:none;position:relative}.mobile summary{list-style:none;cursor:pointer;border:1px solid var(--line);border-radius:9px;padding:3px 12px;font-size:23px}.mobile summary::-webkit-details-marker{display:none}.mobile nav{position:absolute;top:52px;right:0;width:min(280px,85vw);padding:12px;background:#12121f;border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;box-shadow:0 15px 40px #000b}.mobile nav a{padding:10px 12px;border-radius:7px;font-size:13px}.mobile nav a:hover{background:#985cff20}
-.hero{min-height:610px;display:flex;align-items:center;padding:65px 0}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}.tag{display:inline-flex;align-items:center;gap:9px;border:1px solid #985cff66;background:#985cff14;color:#d9c4ff;padding:7px 13px;border-radius:50px;font-size:10px}.dot{width:7px;height:7px;border-radius:50%;background:#54e5b1;box-shadow:0 0 12px #54e5b1}.hero h1{font-size:clamp(40px,6vw,74px);line-height:1.42;font-weight:900;letter-spacing:-2px;margin:22px 0 8px}.subtitle{font-size:18px;color:#e1dcef;font-weight:600}.desc{max-width:550px;color:var(--muted);font-size:13px;line-height:2.5;margin-top:18px}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px}.stats{display:flex;gap:27px;flex-wrap:wrap;margin-top:35px}.stats strong{display:block;font-size:23px}.stats span{font-size:10px;color:var(--muted)}.art{position:relative;min-height:370px;display:grid;place-items:center}.art:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:var(--grad);filter:blur(95px);opacity:.28}.art:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #ffffff20;border-radius:50%;animation:spin 28s linear infinite}.logo{width:min(300px,80%);position:relative;z-index:2;filter:drop-shadow(0 0 30px #985cff55);animation:float 5s ease-in-out infinite}.orbit{position:absolute;z-index:3;border:1px solid #ffffff25;background:#11101dcc;border-radius:9px;padding:9px 13px;font-size:10px}.one{top:38px;right:0}.two{bottom:38px;left:0}@keyframes float{50%{transform:translateY(-12px)}}@keyframes spin{to{transform:rotate(360deg)}}
-.marquee{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;background:#ffffff05}.track{display:flex;width:max-content;gap:42px;animation:marquee 30s linear infinite}.track span{font-size:11px;letter-spacing:2px;color:#858298;white-space:nowrap}.track b{color:var(--pink);margin-right:10px}@keyframes marquee{to{transform:translateX(-50%)}}
-.toolbar{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:27px}.filter{border:1px solid var(--line);background:#ffffff06;color:var(--muted);padding:8px 16px;border-radius:7px;font-size:11px;cursor:pointer}.filter.active,.filter:hover{background:var(--grad);border-color:transparent;color:white}.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.work{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;min-width:0;transition:.25s}.work:hover{transform:translateY(-5px);border-color:#985cff88}.work video{width:100%;aspect-ratio:9/14;object-fit:cover;background:#050509}.info{padding:14px}.number{font-size:10px;color:var(--blue);letter-spacing:1px}.info h3{font-size:13px;margin-top:4px}.info p{font-size:10px;color:var(--muted);margin-top:3px}
-.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.service{background:linear-gradient(145deg,#171727,#0d0d16);border:1px solid var(--line);border-radius:13px;padding:22px;transition:.25s}.service:hover,.service[open]{border-color:#985cff99;transform:translateY(-3px)}.service summary{list-style:none;cursor:pointer}.service summary::-webkit-details-marker{display:none}.service-icon{font-size:26px;margin-bottom:10px}.service h3{font-size:15px;margin-bottom:7px}.intro{font-size:11px;color:var(--muted);line-height:2.2}.toggle{font-size:11px;color:var(--blue);display:inline-block;margin-top:13px}.toggle:after{content:"＋";margin-right:6px}.service[open] .toggle:after{content:"−"}.detail{border-top:1px solid var(--line);padding-top:13px;margin-top:13px;color:#d6d1e4;font-size:11px;line-height:2.35}
-.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:center}.about-art{min-height:320px;border:1px solid var(--line);border-radius:15px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(145deg,#191329,#0d0d16)}.about-art:before{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:var(--purple);filter:blur(90px);opacity:.25}.about-art img{width:180px;position:relative;filter:drop-shadow(0 0 25px #985cff55)}.about-copy h2{font-size:30px;margin:8px 0 15px}.about-copy p{font-size:12px;color:var(--muted);line-height:2.5;margin-bottom:10px}.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.pills span{font-size:10px;border:1px solid var(--line);padding:5px 11px;border-radius:50px;color:#c9b9ee}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.step{border-top:1px solid #985cff99;padding:20px 14px;background:linear-gradient(180deg,#985cff10,transparent)}.step strong{font-size:28px;color:var(--purple)}.step h3{font-size:13px;margin:7px 0}.step p{font-size:10px;color:var(--muted);line-height:2}
-.price-panel{max-width:880px;margin:auto;border:1px solid #985cff66;border-radius:16px;background:linear-gradient(120deg,#985cff14,#ed56c509);padding:35px;text-align:center}.price-panel h3{font-size:24px}.price-panel>p{font-size:12px;color:var(--muted)}.price-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:right;max-width:650px;margin:25px auto}.price-row{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--line);background:#08081155;border-radius:8px;padding:11px 13px;font-size:11px}.price-row span:before{content:"✦";color:var(--pink);margin-left:8px}.price-row b{color:#cbb4ff;font-size:10px;white-space:nowrap}
-.faq{max-width:780px;margin:auto}.faq details{border:1px solid var(--line);border-radius:9px;margin-bottom:9px;background:#ffffff04;overflow:hidden}.faq summary{list-style:none;cursor:pointer;padding:15px 18px;display:flex;justify-content:space-between;font-size:12px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"＋";color:var(--pink)}.faq details[open] summary:after{content:"−"}.answer{padding:0 18px 15px;color:var(--muted);font-size:11px;line-height:2.2}
-.contact{border:1px solid var(--line);border-radius:16px;padding:48px 22px;text-align:center;background:radial-gradient(ellipse at center,#985cff22,transparent 70%),#101019}.contact h2{font-size:clamp(24px,4vw,38px);margin:8px 0}.contact p{font-size:12px;color:var(--muted)}.contact-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}.contact-links a{border:1px solid var(--line);border-radius:8px;padding:10px 15px;font-size:11px}.contact-links a:hover{border-color:var(--purple);background:#985cff18}
-footer{border-top:1px solid var(--line);padding:23px 0;color:var(--muted);font-size:10px}.footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}footer strong{color:var(--pink)}.bot{position:fixed;left:18px;bottom:18px;z-index:40;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--grad);box-shadow:0 5px 28px #985cff66;font-size:21px}.top{position:fixed;right:18px;bottom:18px;z-index:40;width:42px;height:42px;border-radius:10px;background:#222033;color:white;border:1px solid var(--line);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.2s;cursor:pointer}.top.show{opacity:1;pointer-events:auto}
-@media(max-width:900px){.links{gap:10px}.links a{font-size:10px}.work-grid,.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:680px){.container{width:calc(100% - 30px)}.section{padding:68px 0}.nav{height:66px}.brand{font-size:19px}.brand img{width:36px;height:36px}.links,.nav-cta{display:none}.mobile{display:block}.hero{padding:38px 0 50px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:15px;text-align:center}.art{min-height:230px;order:-1}.logo{width:175px}.art:before{width:180px;height:180px}.art:after{width:220px;height:220px}.one{top:10px;right:1%}.two{bottom:10px;left:1%}.hero h1{font-size:clamp(35px,9vw,50px);letter-spacing:-1px}.subtitle{font-size:15px}.desc{font-size:12px;margin:14px auto 0}.actions,.stats{justify-content:center}.stats{gap:19px;margin-top:25px}.section-head{margin-bottom:28px}.section-head p{font-size:11px}.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.info{padding:9px}.info h3{font-size:11px}.info p{font-size:9px}.services{grid-template-columns:1fr;gap:10px}.service{padding:19px}.about{grid-template-columns:1fr;gap:22px}.about-art{min-height:220px}.about-art img{width:140px}.about-copy h2{font-size:25px}.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.step{padding:15px 10px}.price-panel{padding:26px 13px}.price-panel h3{font-size:21px}.price-list{gap:8px}.price-row{padding:9px;font-size:10px}.contact{padding:32px 14px}.contact-links a{font-size:10px;padding:9px 11px}.footer{justify-content:center;text-align:center}}
-@media(max-width:370px){.work-grid,.price-list{grid-template-columns:1fr}.actions{flex-direction:column}.actions a{width:100%}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
-</style></head>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{background:var(--bg);color:#f8f7ff;font-family:Vazirmatn,sans-serif;line-height:1.9;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 8% 10%,#713cff20,transparent 35%),radial-gradient(ellipse at 90% 55%,#ed56c510,transparent 36%)}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+img,video{max-width:100%;display:block}
+.container{width:min(1160px,calc(100% - 40px));margin:auto}
+.section{padding:90px 0}
+.gradient{background:var(--grad);background-clip:text;-webkit-background-clip:text;color:transparent}
+.eyebrow{font-size:11px;font-weight:800;letter-spacing:2px;color:var(--blue)}
+.section-head{text-align:center;margin:0 auto 38px}
+.section-head h2{font-size:clamp(27px,4vw,43px);font-weight:900;margin-top:8px}
+.section-head p{font-size:13px;color:var(--muted);margin-top:8px}
+
+header{position:sticky;top:0;z-index:50;background:#080811ed;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:9px;font-size:22px;font-weight:900;white-space:nowrap}
+.brand img{width:42px;height:42px;object-fit:contain}
+.links{display:flex;gap:20px;list-style:none}
+.links a{font-size:12px;color:var(--muted)}
+.links a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:9px;padding:11px 19px;font-size:12px;font-weight:800;cursor:pointer;transition:.25s}
+.primary{background:var(--grad);color:white}
+.primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px #985cff45}
+.secondary{border:1px solid #ffffff30}
+.secondary:hover{border-color:var(--purple);background:#985cff18}
+.mobile{display:none;position:relative}
+.mobile summary{list-style:none;cursor:pointer;border:1px solid var(--line);border-radius:9px;padding:3px 12px;font-size:23px}
+.mobile summary::-webkit-details-marker{display:none}
+.mobile nav{position:absolute;top:52px;right:0;width:min(280px,85vw);padding:12px;background:#12121f;border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;box-shadow:0 15px 40px #000b}
+.mobile nav a{padding:10px 12px;border-radius:7px;font-size:13px}
+.mobile nav a:hover{background:#985cff20}
+
+.hero{min-height:610px;display:flex;align-items:center;padding:65px 0}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}
+.tag{display:inline-flex;align-items:center;gap:9px;border:1px solid #985cff66;background:#985cff14;color:#d9c4ff;padding:7px 13px;border-radius:50px;font-size:10px}
+.dot{width:7px;height:7px;border-radius:50%;background:#54e5b1;box-shadow:0 0 12px #54e5b1}
+.hero h1{font-size:clamp(40px,6vw,74px);line-height:1.42;font-weight:900;letter-spacing:-2px;margin:22px 0 8px}
+.subtitle{font-size:18px;color:#e1dcef;font-weight:600}
+.desc{max-width:550px;color:var(--muted);font-size:13px;line-height:2.5;margin-top:18px}
+.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:26px}
+.stats{display:flex;gap:27px;flex-wrap:wrap;margin-top:35px}
+.stats strong{display:block;font-size:23px}
+.stats span{font-size:10px;color:var(--muted)}
+.art{position:relative;min-height:370px;display:grid;place-items:center}
+.art:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:var(--grad);filter:blur(95px);opacity:.28}
+.art:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #ffffff20;border-radius:50%;animation:spin 28s linear infinite}
+.logo{width:min(300px,80%);position:relative;z-index:2;filter:drop-shadow(0 0 30px #985cff55);animation:float 5s ease-in-out infinite}
+.orbit{position:absolute;z-index:3;border:1px solid #ffffff25;background:#11101dcc;border-radius:9px;padding:9px 13px;font-size:10px}
+.one{top:38px;right:0}
+.two{bottom:38px;left:0}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.marquee{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;background:#ffffff05}
+.track{display:flex;width:max-content;gap:42px;animation:marquee 30s linear infinite}
+.track span{font-size:11px;letter-spacing:2px;color:#858298;white-space:nowrap}
+.track b{color:var(--pink);margin-right:10px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+.toolbar{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:27px}
+.filter{border:1px solid var(--line);background:#ffffff06;color:var(--muted);padding:8px 16px;border-radius:7px;font-size:11px;cursor:pointer}
+.filter.active,.filter:hover{background:var(--grad);border-color:transparent;color:white}
+.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.work{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden;min-width:0;transition:.25s}
+.work:hover{transform:translateY(-5px);border-color:#985cff88}
+.work video{width:100%;aspect-ratio:9/14;object-fit:cover;background:#050509}
+.info{padding:14px}
+.number{font-size:10px;color:var(--blue);letter-spacing:1px}
+.info h3{font-size:13px;margin-top:4px}
+.info p{font-size:10px;color:var(--muted);margin-top:3px}
+
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.service{background:linear-gradient(145deg,#171727,#0d0d16);border:1px solid var(--line);border-radius:13px;padding:22px;transition:.25s}
+.service:hover,.service[open]{border-color:#985cff99;transform:translateY(-3px)}
+.service summary{list-style:none;cursor:pointer}
+.service summary::-webkit-details-marker{display:none}
+.service-icon{font-size:26px;margin-bottom:10px}
+.service h3{font-size:15px;margin-bottom:7px}
+.intro{font-size:11px;color:var(--muted);line-height:2.2}
+.toggle{font-size:11px;color:var(--blue);display:inline-block;margin-top:13px}
+.toggle:after{content:"＋";margin-right:6px}
+.service[open] .toggle:after{content:"−"}
+.detail{border-top:1px solid var(--line);padding-top:13px;margin-top:13px;color:#d6d1e4;font-size:11px;line-height:2.35}
+
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:42px;align-items:center}
+.about-art{min-height:320px;border:1px solid var(--line);border-radius:15px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(145deg,#191329,#0d0d16)}
+.about-art:before{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:var(--purple);filter:blur(90px);opacity:.25}
+.about-art img{width:180px;position:relative;filter:drop-shadow(0 0 25px #985cff55)}
+.about-copy h2{font-size:30px;margin:8px 0 15px}
+.about-copy p{font-size:12px;color:var(--muted);line-height:2.5;margin-bottom:10px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pills span{font-size:10px;border:1px solid var(--line);padding:5px 11px;border-radius:50px;color:#c9b9ee}
+
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.step{border-top:1px solid #985cff99;padding:20px 14px;background:linear-gradient(180deg,#985cff10,transparent)}
+.step strong{font-size:28px;color:var(--purple)}
+.step h3{font-size:13px;margin:7px 0}
+.step p{font-size:10px;color:var(--muted);line-height:2}
+
+.price-panel{max-width:880px;margin:auto;border:1px solid #985cff66;border-radius:16px;background:linear-gradient(120deg,#985cff14,#ed56c509);padding:35px;text-align:center}
+.price-panel h3{font-size:24px}
+.price-panel>p{font-size:12px;color:var(--muted)}
+.price-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:right;max-width:650px;margin:25px auto}
+.price-row{display:flex;justify-content:space-between;gap:10px;border:1px solid var(--line);background:#08081155;border-radius:8px;padding:11px 13px;font-size:11px}
+.price-row span:before{content:"✦";color:var(--pink);margin-left:8px}
+.price-row b{color:#cbb4ff;font-size:10px;white-space:nowrap}
+
+.faq{max-width:780px;margin:auto}
+.faq details{border:1px solid var(--line);border-radius:9px;margin-bottom:9px;background:#ffffff04;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:15px 18px;display:flex;justify-content:space-between;font-size:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"＋";color:var(--pink)}
+.faq details[open] summary:after{content:"−"}
+.answer{padding:0 18px 15px;color:var(--muted);font-size:11px;line-height:2.2}
+
+.contact{border:1px solid var(--line);border-radius:16px;padding:48px 22px;text-align:center;background:radial-gradient(ellipse at center,#985cff22,transparent 70%),#101019}
+.contact h2{font-size:clamp(24px,4vw,38px);margin:8px 0}
+.contact p{font-size:12px;color:var(--muted)}
+.contact-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:24px}
+.contact-links a{border:1px solid var(--line);border-radius:8px;padding:10px 15px;font-size:11px}
+.contact-links a:hover{border-color:var(--purple);background:#985cff18}
+
+footer{border-top:1px solid var(--line);padding:23px 0;color:var(--muted);font-size:10px}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+footer strong{color:var(--pink)}
+.bot{position:fixed;left:18px;bottom:18px;z-index:40;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--grad);box-shadow:0 5px 28px #985cff66;font-size:21px}
+.top{position:fixed;right:18px;bottom:18px;z-index:40;width:42px;height:42px;border-radius:10px;background:#222033;color:white;border:1px solid var(--line);display:grid;place-items:center;opacity:0;pointer-events:none;transition:.2s;cursor:pointer}
+.top.show{opacity:1;pointer-events:auto}
+
+@media(max-width:900px){
+.links{gap:10px}
+.links a{font-size:10px}
+.work-grid,.services{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+.container{width:calc(100% - 30px)}
+.section{padding:68px 0}
+.nav{height:66px}
+.brand{font-size:19px}
+.brand img{width:36px;height:36px}
+.links,.nav-cta{display:none}
+.mobile{display:block}
+.hero{padding:38px 0 50px;min-height:auto}
+.hero-grid{grid-template-columns:1fr;gap:15px;text-align:center}
+.art{min-height:230px;order:-1}
+.logo{width:175px}
+.art:before{width:180px;height:180px}
+.art:after{width:220px;height:220px}
+.one{top:10px;right:1%}
+.two{bottom:10px;left:1%}
+.hero h1{font-size:clamp(35px,9vw,50px);letter-spacing:-1px}
+.subtitle{font-size:15px}
+.desc{font-size:12px;margin:14px auto 0}
+.actions,.stats{justify-content:center}
+.stats{gap:19px;margin-top:25px}
+.section-head{margin-bottom:28px}
+.section-head p{font-size:11px}
+.work-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.info{padding:9px}
+.info h3{font-size:11px}
+.info p{font-size:9px}
+.services{grid-template-columns:1fr;gap:10px}
+.service{padding:19px}
+.about{grid-template-columns:1fr;gap:22px}
+.about-art{min-height:220px}
+.about-art img{width:140px}
+.about-copy h2{font-size:25px}
+.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.step{padding:15px 10px}
+.price-panel{padding:26px 13px}
+.price-panel h3{font-size:21px}
+.price-list{gap:8px}
+.price-row{padding:9px;font-size:10px}
+.contact{padding:32px 14px}
+.contact-links a{font-size:10px;padding:9px 11px}
+.footer{justify-content:center;text-align:center}
+}
+@media(max-width:370px){
+.work-grid,.price-list{grid-template-columns:1fr}
+.actions{flex-direction:column}
+.actions a{width:100%}
+}
+@media(prefers-reduced-motion:reduce){
+*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+</style>
+</head>
+
 <body>
-<header><div class="container nav">
-<a class="brand" href="#home"><img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="لوگوی KY.frame"><span>KY.<span class="gradient">frame</span></span></a>
-<ul class="links"><li><a href="#home">خانه</a></li><li><a href="#portfolio">نمونه‌کارها</a></li><li><a href="#services">خدمات</a></li><li><a href="#about">درباره من</a></li><li><a href="#pricing">تعرفه‌ها</a></li><li><a href="#contact">ارتباط</a></li></ul>
+<header>
+<div class="container nav">
+<a class="brand" href="#home">
+<img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="لوگوی KY.frame">
+<span>KY.<span class="gradient">frame</span></span>
+</a>
+
+<ul class="links">
+<li><a href="#home">خانه</a></li>
+<li><a href="#portfolio">نمونه‌کارها</a></li>
+<li><a href="#services">خدمات</a></li>
+<li><a href="#about">درباره من</a></li>
+<li><a href="#pricing">تعرفه‌ها</a></li>
+<li><a href="#contact">ارتباط</a></li>
+</ul>
+
 <a class="btn primary nav-cta" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">شروع همکاری ↗</a>
-<details class="mobile"><summary aria-label="باز کردن منو">☰</summary><nav><a href="#home">خانه</a><a href="#portfolio">نمونه‌کارها</a><a href="#services">خدمات</a><a href="#about">درباره من</a><a href="#pricing">تعرفه‌ها</a><a href="#contact">ارتباط</a><a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">ربات ثبت سفارش ↗</a></nav></details>
-</div></header>
+
+<details class="mobile">
+<summary aria-label="باز کردن منو">☰</summary>
+<nav>
+<a href="#home">خانه</a>
+<a href="#portfolio">نمونه‌کارها</a>
+<a href="#services">خدمات</a>
+<a href="#about">درباره من</a>
+<a href="#pricing">تعرفه‌ها</a>
+<a href="#contact">ارتباط</a>
+<a href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">ربات ثبت سفارش ↗</a>
+</nav>
+</details>
+</div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="container hero-grid"><div>
+<section class="hero" id="home">
+<div class="container hero-grid">
+<div>
 <div class="tag"><i class="dot"></i> INDEPENDENT VIDEO EDITOR · KY.FRAME</div>
-<h1>تصویر را ببین.<br><span class="gradient">متفاوت روایت کن.</span></h1><div class="subtitle">تدوین ویدئو، با نگاهی متفاوت</div>
+<h1>تصویر را ببین.<br><span class="gradient">متفاوت روایت کن.</span></h1>
+<div class="subtitle">تدوین ویدئو، با نگاهی متفاوت</div>
 <p class="desc">به دنیای KY.frame خوش آمدی؛ جایی که هر کات، هر حرکت و هر فریم با هدف خلق یک تجربه بصری متفاوت کنار هم قرار می‌گیرند. اینجا ویدئو فقط کنار هم قرار گرفتن تصاویر نیست؛ هر پروژه فرصتی برای روایت یک داستان تازه است.</p>
-<div class="actions"><a class="btn primary" href="#portfolio">مشاهده نمونه‌کارها ↗</a><a class="btn secondary" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">درخواست همکاری</a></div>
-<div class="stats"><div><strong>02+</strong><span>سال تجربه تدوین</span></div><div><strong>06</strong><span>حوزه خدمات</span></div><div><strong>∞</strong><span>ایده برای خلق تفاوت</span></div></div>
-</div><div class="art"><div class="orbit one">CREATIVE VISUALS ✦</div><div class="orbit two">KY.FRAME / CREATIVE STUDIO</div><img class="logo" src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame"></div></div></section>
-<div class="marquee"><div class="track"><span>VIDEO EDITING <b>✦</b></span><span>CREATIVE DIRECTION <b>✦</b></span><span>GAMING EDITS <b>✦</b></span><span>REELS <b>✦</b></span><span>COMMERCIAL FILMS <b>✦</b></span><span>KY.FRAME <b>✦</b></span><span>VIDEO EDITING <b>✦</b></span><span>CREATIVE DIRECTION <b>✦</b></span><span>GAMING EDITS <b>✦</b></span><span>REELS <b>✦</b></span><span>COMMERCIAL FILMS <b>✦</b></span><span>KY.FRAME <b>✦</b></span></div></div>
-<section class="section" id="portfolio"><div class="container"><div class="section-head"><div class="eyebrow">SELECTED WORKS / 2026</div><h2>پروژه‌هایی که <span class="gradient">حرف می‌زنند.</span></h2><p>نگاهی به نمونه‌کارهای تدوین KY.frame</p></div>
-<div class="toolbar"><button class="filter active" data-filter="all" type="button">همه پروژه‌ها</button><button class="filter" data-filter="video" type="button">تدوین ویدئو</button></div><div class="work-grid">
-<article class="work" data-category="video"><video controls playsinline preload="metadata"><source src="videos/VID_20261218_015445_294.mp4" type="video/mp4"></video><div class="info"><div class="number">PROJECT / 01</div><h3>نمونه تدوین شماره یک</h3><p>Video Editing · KY.frame</p></div></article>
-<article class="work" data-category="video"><video controls playsinline preload="metadata"><source src="videos/VID_20261217_225741_418.mp4" type="video/mp4"></video><div class="info"><div class="number">PROJECT / 02</div><h3>نمونه تدوین شماره دو</h3><p>Video Editing · KY.frame</p></div></article>
-<article class="work" data-category="video"><video controls playsinline preload="metadata"><source src="videos/VID_20261218_015317_511.mp4" type="video/mp4"></video><div class="info"><div class="number">PROJECT / 03</div><h3>نمونه تدوین شماره سه</h3><p>Video Editing · KY.frame</p></div></article>
-<article class="work" data-category="video"><video controls playsinline preload="metadata"><source src="videos/VID_20261218_181827_686.mp4" type="video/mp4"></video><div class="info"><div class="number">PROJECT / 04</div><h3>نمونه تدوین شماره چهار</h3><p>Video Editing · KY.frame</p></div></article>
-<article class="work" data-category="video"><video controls playsinline preload="metadata"><source src="videos/VID_20261218_181839_870.mp4" type="video/mp4"></video><div class="info"><div class="number">PROJECT / 05</div><h3>نمونه تدوین شماره پنج</h3><p>Video Editing · KY.frame</p></div></article>
-</div></div></section>
-<section class="section" id="services"><div class="container"><div class="section-head"><div class="eyebrow">WHAT I DO</div><h2>خدمات <span class="gradient">KY.frame</span></h2><p>هر پروژه، با سبک و هویت بصری مخصوص خودش</p></div><div class="services">
-<details class="service"><summary><div class="service-icon">✂️</div><h3>ادیت ساده و روزمره</h3><p class="intro">تدوین تمیز و منظم برای ویدئوهایی که به اجرای روان نیاز دارند.</p><span class="toggle">مشاهده توضیحات</span></summary><div class="detail">برش و چیدمان اصولی تصاویر، تنظیم ریتم، اصلاح رنگ پایه، هماهنگی صدا و موسیقی و خروجی مناسب شبکه‌های اجتماعی.</div></details>
-<details class="service"><summary><div class="service-icon">🎮</div><h3>ادیت گیمینگ</h3><p class="intro">تبدیل لحظات بازی به ویدئوهایی پرانرژی و جذاب.</p><span class="toggle">مشاهده توضیحات</span></summary><div class="detail">انتخاب لحظات مهم، کات‌های سریع، افکت‌های تصویری و صوتی، سینک با موسیقی و ریتم متناسب با فضای بازی.</div></details>
-<details class="service"><summary><div class="service-icon">📱</div><h3>ادیت حرفه‌ای ریلز</h3><p class="intro">ساخت ریلزهای چشم‌گیر برای معرفی محصول، برند یا محتوای شخصی.</p><span class="toggle">مشاهده توضیحات</span></summary><div class="detail">شروع قدرتمند، تدوین ریتمیک، زیرنویس و تایپوگرافی، اصلاح رنگ، افکت‌های هدفمند و خروجی عمودی مناسب اینستاگرام.</div></details>
-<details class="service"><summary><div class="service-icon">🏭</div><h3>صنعتی و تبلیغاتی</h3><p class="intro">نمایش حرفه‌ای کسب‌وکار، خدمات و محصولات با روایت تصویری.</p><span class="toggle">مشاهده توضیحات</span></summary><div class="detail">تدوین ویدئوهای معرفی مجموعه و محصول، انتخاب نماها، فضاسازی موسیقایی، اصلاح رنگ و روایت منسجم برای برند.</div></details>
-<details class="service"><summary><div class="service-icon">✨</div><h3>استوری موشن</h3><p class="intro">استوری‌های متحرک و گرافیکی برای اطلاع‌رسانی و تبلیغات.</p><span class="toggle">مشاهده توضیحات</span></summary><div class="detail">حرکت‌دهی متن و عناصر گرافیکی، ترنزیشن، زمان‌بندی دقیق و خروجی مناسب استوری.</div></details>
-<details class="service"><summary><div class="service-icon">🏎️</div><h3>ادیت ماشینی</h3><p class="intro">تدوین سینمایی با تمرکز بر خودرو و حرکت.</p><span class="toggle">مشاهده توضیحات</span></summary><div class="detail">هماهنگی کات با موسیقی، اسلوموشن، افکت‌های حرکتی، اصلاح رنگ سینمایی و برجسته‌کردن جزئیات خودرو.</div></details>
-</div></div></section>
-<section class="section" id="about"><div class="container about"><div class="about-art"><img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="نشان KY.frame"></div><div class="about-copy"><div class="eyebrow">ABOUT KY.FRAME</div><h2>پشت هر فریم، <span class="gradient">یک نگاه متفاوت</span></h2><p>من در KY.frame روی تدوین ویدئو و ساخت تجربه‌های بصری متفاوت تمرکز دارم. از ریلز و محتوای شبکه‌های اجتماعی تا پروژه‌های گیمینگ، تبلیغاتی و صنعتی؛ هدفم این است که هر ویدئو متناسب با موضوع خودش روایت شود.</p><p>برای من تدوین فقط کنار هم گذاشتن چند تصویر نیست؛ انتخاب درست لحظه‌ها، ریتم، صدا و جزئیات است که به یک ویدئو شخصیت می‌دهد.</p><div class="pills"><span>Video Editing</span><span>Creative Editing</span><span>Reels</span><span>Motion</span><span>Visual Storytelling</span></div></div></div></section>
-<section class="section"><div class="container"><div class="section-head"><div clas
+<div class="actions">
+<a class="btn primary" href="#portfolio">مشاهده نمونه‌کارها ↗</a>
+<a class="btn secondary" href="https://t.me/Kyframe_bot" target="_blank" rel="noopener">درخواست همکاری</a>
+</div>
+<div class="stats">
+<div><strong>02+</strong><span>سال تجربه تدوین</span></div>
+<div><strong>06</strong><span>حوزه خدمات</span></div>
+<div><strong>∞</strong><span>ایده برای خلق تفاوت</span></div>
+</div>
+</div>
+<div class="art">
+<div class="orbit one">CREATIVE VISUALS ✦</div>
+<div class="orbit two">KY.FRAME / CREATIVE STUDIO</div>
+<img class="logo" src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="KY.frame">
+</div>
+</div>
+</section>
+
+<div class="marquee">
+<div class="track">
+<span>VIDEO EDITING <b>✦</b></span>
+<span>CREATIVE DIRECTION <b>✦</b></span>
+<span>GAMING EDITS <b>✦</b></span>
+<span>REELS <b>✦</b></span>
+<span>COMMERCIAL FILMS <b>✦</b></span>
+<span>KY.FRAME <b>✦</b></span>
+<span>VIDEO EDITING <b>✦</b></span>
+<span>CREATIVE DIRECTION <b>✦</b></span>
+<span>GAMING EDITS <b>✦</b></span>
+<span>REELS <b>✦</b></span>
+<span>COMMERCIAL FILMS <b>✦</b></span>
+<span>KY.FRAME <b>✦</b></span>
+</div>
+</div>
+
+<section class="section" id="portfolio">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">SELECTED WORKS / 2026</div>
+<h2>پروژه‌هایی که <span class="gradient">حرف می‌زنند.</span></h2>
+<p>نگاهی به نمونه‌کارهای تدوین KY.frame</p>
+</div>
+<div class="toolbar">
+<button class="filter active" data-filter="all" type="button">همه پروژه‌ها</button>
+<button class="filter" data-filter="video" type="button">تدوین ویدئو</button>
+</div>
+<div class="work-grid">
+
+<article class="work" data-category="video">
+<video controls playsinline preload="metadata">
+<source src="videos/VID_20261218_015445_294.mp4" type="video/mp4">
+</video>
+<div class="info"><div class="number">PROJECT / 01</div><h3>نمونه تدوین شماره یک</h3><p>Video Editing · KY.frame</p></div>
+</article>
+
+<article class="work" data-category="video">
+<video controls playsinline preload="metadata">
+<source src="videos/VID_20261217_225741_418.mp4" type="video/mp4">
+</video>
+<div class="info"><div class="number">PROJECT / 02</div><h3>نمونه تدوین شماره دو</h3><p>Video Editing · KY.frame</p></div>
+</article>
+
+<article class="work" data-category="video">
+<video controls playsinline preload="metadata">
+<source src="videos/VID_20261218_015317_511.mp4" type="video/mp4">
+</video>
+<div class="info"><div class="number">PROJECT / 03</div><h3>نمونه تدوین شماره سه</h3><p>Video Editing · KY.frame</p></div>
+</article>
+
+<article class="work" data-category="video">
+<video controls playsinline preload="metadata">
+<source src="videos/VID_20261218_181827_686.mp4" type="video/mp4">
+</video>
+<div class="info"><div class="number">PROJECT / 04</div><h3>نمونه تدوین شماره چهار</h3><p>Video Editing · KY.frame</p></div>
+</article>
+
+<article class="work" data-category="video">
+<video controls playsinline preload="metadata">
+<source src="videos/VID_20261218_181839_870.mp4" type="video/mp4">
+</video>
+<div class="info"><div class="number">PROJECT / 05</div><h3>نمونه تدوین شماره پنج</h3><p>Video Editing · KY.frame</p></div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="services">
+<div class="container">
+<div class="section-head">
+<div class="eyebrow">WHAT I DO</div>
+<h2>خدمات <span class="gradient">KY.frame</span></h2>
+<p>هر پروژه، با سبک و هویت بصری مخصوص خودش</p>
+</div>
+
+<div class="services">
+
+<details class="service">
+<summary>
+<div class="service-icon">✂️</div>
+<h3>ادیت ساده و روزمره</h3>
+<p class="intro">تدوین تمیز و منظم برای ویدئوهایی که به اجرای روان نیاز دارند.</p>
+<span class="toggle">مشاهده توضیحات</span>
+</summary>
+<div class="detail">برش و چیدمان اصولی تصاویر، تنظیم ریتم، اصلاح رنگ پایه، هماهنگی صدا و موسیقی و خروجی مناسب شبکه‌های اجتماعی.</div>
+</details>
+
+<details class="service">
+<summary>
+<div class="service-icon">🎮</div>
+<h3>ادیت گیمینگ</h3>
+<p class="intro">تبدیل لحظات بازی به ویدئوهایی پرانرژی و جذاب.</p>
+<span class="toggle">مشاهده توضیحات</span>
+</summary>
+<div class="detail">انتخاب لحظات مهم، کات‌های سریع، افکت‌های تصویری و صوتی، سینک با موسیقی و ریتم متناسب با فضای بازی.</div>
+</details>
+
+<details class="service">
+<summary>
+<div class="service-icon">📱</div>
+<h3>ادیت حرفه‌ای ریلز</h3>
+<p class="intro">ساخت ریلزهای چشم‌گیر برای معرفی محصول، برند یا محتوای شخصی.</p>
+<span class="toggle">مشاهده توضیحات</span>
+</summary>
+<div class="detail">شروع قدرتمند، تدوین ریتمیک، زیرنویس و تایپوگرافی، اصلاح رنگ، افکت‌های هدفمند و خروجی عمودی مناسب اینستاگرام.</div>
+</details>
+
+<details class="service">
+<summary>
+<div class="service-icon">🏭</div>
+<h3>صنعتی و تبلیغاتی</h3>
+<p class="intro">نمایش حرفه‌ای کسب‌وکار، خدمات و محصولات با روایت تصویری.</p>
+<span class="toggle">مشاهده توضیحات</span>
+</summary>
+<div class="detail">تدوین ویدئوهای معرفی مجموعه و محصول، انتخاب نماها، فضاسازی موسیقایی، اصلاح رنگ و روایت منسجم برای برند.</div>
+</details>
+
+<details class="service">
+<summary>
+<div class="service-icon">✨</div>
+<h3>استوری موشن</h3>
+<p class="intro">استوری‌های متحرک و گرافیکی برای اطلاع‌رسانی و تبلیغات.</p>
+<span class="toggle">مشاهده توضیحات</span>
+</summary>
+<div class="detail">حرکت‌دهی متن و عناصر گرافیکی، ترنزیشن، زمان‌بندی دقیق و خروجی مناسب استوری.</div>
+</details>
+
+<details class="service">
+<summary>
+<div class="service-icon">🏎️</div>
+<h3>ادیت ماشینی</h3>
+<p class="intro">تدوین سینمایی با تمرکز بر خودرو و حرکت.</p>
+<span class="toggle">مشاهده توضیحات</span>
+</summary>
+<div class="detail">هماهنگی کات با موسیقی، اسلوموشن، افکت‌های حرکتی، اصلاح رنگ سینمایی و برجسته‌کردن جزئیات خودرو.</div>
+</details>
+
+</div>
+</div>
+</section>
+
+<section class="section" id="about">
+<div class="container about">
+<div class="about-art">
+<img src="07f42e11-b4fd-455a-b234-83a6bba93e9a.png" alt="نشان KY.frame">
+</div>
+<div class="about-copy">
+<div class="eyebrow">ABOUT KY.FRAME</div>
+<h2>پشت هر فریم، <span class="gradient">یک نگاه متفاوت</span></h2>
+<p>من در KY.frame روی تدوین ویدئو و ساخت تجربه‌های بصری متفاوت تمرکز دارم. از ریلز و محتوای شبکه‌های اجتماعی تا پروژه‌های گیمینگ، تبلیغاتی و صنعتی؛ هدفم این است که هر ویدئو متناسب با موضوع خودش روایت شود.</p>
+<p>برای من تدوین فقط کنار 
